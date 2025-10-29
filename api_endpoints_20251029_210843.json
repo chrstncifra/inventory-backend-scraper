@@ -1,0 +1,110 @@
+{
+  "generated_at": "2025-10-29T21:08:43.398049",
+  "total_endpoints": 13,
+  "endpoints": [
+    {
+      "name": "Customers",
+      "port": 3026,
+      "tags_title": "Customers",
+      "method": "POST",
+      "full_path": "/api/v1/validate",
+      "operation_id": "validateT24UserId"
+    },
+    {
+      "name": "Customers",
+      "port": 3026,
+      "tags_title": "Customers",
+      "method": "POST",
+      "full_path": "/api/v1/user/details",
+      "operation_id": "userDetails"
+    },
+    {
+      "name": "Customers",
+      "port": 3026,
+      "tags_title": "Customers",
+      "method": "POST",
+      "full_path": "/api/v1/details",
+      "operation_id": "customerDetails"
+    },
+    {
+      "name": "Customers",
+      "port": 3026,
+      "tags_title": "Customers",
+      "method": "POST",
+      "full_path": "/api/v1/createT24User",
+      "operation_id": "createT24User"
+    },
+    {
+      "name": "Customers",
+      "port": 3026,
+      "tags_title": "Customers",
+      "method": "POST",
+      "full_path": "/api/v1/createT24Customer",
+      "operation_id": "createT24Customer"
+    },
+    {
+      "name": "Customers",
+      "port": 3026,
+      "tags_title": "Customers",
+      "method": "POST",
+      "full_path": "/api/v1/cooling-off/inquiry",
+      "operation_id": "coolOff"
+    },
+    {
+      "name": "Customers",
+      "port": 3026,
+      "tags_title": "Customers",
+      "method": "POST",
+      "full_path": "/api/v1/contact/details",
+      "operation_id": "contactDetails"
+    },
+    {
+      "name": "Fund Transfers (PESONet)",
+      "port": 3029,
+      "tags_title": "Fund Transfers",
+      "method": "POST",
+      "full_path": "/api/v1/validate",
+      "operation_id": "ftvalidate"
+    },
+    {
+      "name": "Fund Transfers (PESONet)",
+      "port": 3029,
+      "tags_title": "Fund Transfers",
+      "method": "POST",
+      "full_path": "/api/v1/transfers",
+      "operation_id": "ewbtransfer"
+    },
+    {
+      "name": "Fund Transfers (PESONet)",
+      "port": 3029,
+      "tags_title": "PESONet Limit",
+      "method": "POST",
+      "full_path": "/api/v1/funds/transfer/limit",
+      "operation_id": "pesonetAmountLimit"
+    },
+    {
+      "name": "Fund Transfers (PESONet)",
+      "port": 3029,
+      "tags_title": "PESONet Limit",
+      "method": "POST",
+      "full_path": "/api/v1/funds/transfer/limit/validate",
+      "operation_id": "setLimitValidate"
+    },
+    {
+      "name": "Fund Transfers (PESONet)",
+      "port": 3029,
+      "tags_title": "PESONet Limit",
+      "method": "GET",
+      "full_path": "/api/v1/limits/{accountNumber}",
+      "operation_id": "inquireAmountLimit"
+    },
+    {
+      "name": "Fund Transfers (PESONet)",
+      "port": 3029,
+      "tags_title": "PESONet Limit",
+      "method": "GET",
+      "full_path": "/api/v1/limits/increments",
+      "operation_id": "limitsIncrements"
+    }
+  ]
+}

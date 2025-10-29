@@ -1,0 +1,251 @@
+============================================================
+API CONNECTION SUMMARY REPORT
+============================================================
+Generated at: 2025-10-29 21:13:24
+Total ports configured: 51
+Successful connections: 38
+Failed connections: 13
+============================================================
+
+✅ SUCCESSFUL CONNECTIONS:
+----------------------------------------
+Port: 3026
+URL: http://172.16.87.8:3026/v3/api-docs
+Endpoints found: 7
+--------------------
+Port: 3027
+URL: http://172.16.87.8:3027/v3/api-docs
+Endpoints found: 13
+--------------------
+Port: 3029
+URL: http://172.16.87.8:3029/v3/api-docs
+Endpoints found: 6
+--------------------
+Port: 3032
+URL: http://172.16.87.8:3032/v3/api-docs
+Endpoints found: 15
+--------------------
+Port: 3033
+URL: http://172.16.87.8:3033/v3/api-docs
+Endpoints found: 4
+--------------------
+Port: 3034
+URL: http://172.16.87.8:3034/v3/api-docs
+Endpoints found: 2
+--------------------
+Port: 3035
+URL: http://172.16.87.8:3035/v3/api-docs
+Endpoints found: 4
+--------------------
+Port: 3036
+URL: http://172.16.87.8:3036/v3/api-docs
+Endpoints found: 3
+--------------------
+Port: 3038
+URL: http://172.16.87.8:3038/v3/api-docs
+Endpoints found: 3
+--------------------
+Port: 3039
+URL: http://172.16.87.8:3039/v3/api-docs
+Endpoints found: 7
+--------------------
+Port: 3040
+URL: http://172.16.87.8:3040/v3/api-docs
+Endpoints found: 3
+--------------------
+Port: 3043
+URL: http://172.16.87.8:3043/v3/api-docs
+Endpoints found: 4
+--------------------
+Port: 3044
+URL: http://172.16.87.8:3044/v3/api-docs
+Endpoints found: 6
+--------------------
+Port: 3045
+URL: http://172.16.87.8:3045/v3/api-docs
+Endpoints found: 6
+--------------------
+Port: 3046
+URL: http://172.16.87.8:3046/v3/api-docs
+Endpoints found: 3
+--------------------
+Port: 3047
+URL: http://172.16.87.8:3047/v3/api-docs
+Endpoints found: 2
+--------------------
+Port: 3048
+URL: http://172.16.87.8:3048/v3/api-docs
+Endpoints found: 4
+--------------------
+Port: 3054
+URL: http://172.16.87.8:3054/v3/api-docs
+Endpoints found: 3
+--------------------
+Port: 3055
+URL: http://172.16.87.8:3055/v3/api-docs
+Endpoints found: 3
+--------------------
+Port: 3056
+URL: http://172.16.87.8:3056/v3/api-docs
+Endpoints found: 1
+--------------------
+Port: 3058
+URL: http://172.16.87.8:3058/v3/api-docs
+Endpoints found: 1
+--------------------
+Port: 3060
+URL: http://172.16.87.8:3060/v3/api-docs
+Endpoints found: 3
+--------------------
+Port: 3071
+URL: http://172.16.87.8:3071/v3/api-docs
+Endpoints found: 3
+--------------------
+Port: 3074
+URL: http://172.16.87.8:3074/v3/api-docs
+Endpoints found: 2
+--------------------
+Port: 3076
+URL: http://172.16.87.8:3076/v3/api-docs
+Endpoints found: 1
+--------------------
+Port: 3078
+URL: http://172.16.87.8:3078/v3/api-docs
+Endpoints found: 2
+--------------------
+Port: 3082
+URL: http://172.16.87.8:3082/v3/api-docs
+Endpoints found: 1
+--------------------
+Port: 3083
+URL: http://172.16.87.8:3083/v3/api-docs
+Endpoints found: 2
+--------------------
+Port: 3084
+URL: http://172.16.87.8:3084/v3/api-docs
+Endpoints found: 4
+--------------------
+Port: 3085
+URL: http://172.16.87.8:3085/v3/api-docs
+Endpoints found: 3
+--------------------
+Port: 3086
+URL: http://172.16.87.8:3086/v3/api-docs
+Endpoints found: 4
+--------------------
+Port: 3088
+URL: http://172.16.87.8:3088/v3/api-docs
+Endpoints found: 0
+--------------------
+Port: 3089
+URL: http://172.16.87.8:3089/v3/api-docs
+Endpoints found: 6
+--------------------
+Port: 3091
+URL: http://172.16.87.8:3091/v3/api-docs
+Endpoints found: 4
+--------------------
+Port: 3092
+URL: http://172.16.87.8:3092/v3/api-docs
+Endpoints found: 4
+--------------------
+Port: 3094
+URL: http://172.16.87.8:3094/v3/api-docs
+Endpoints found: 3
+--------------------
+Port: 3095
+URL: http://172.16.87.8:3095/v3/api-docs
+Endpoints found: 2
+--------------------
+Port: 3096
+URL: http://172.16.87.8:3096/v3/api-docs
+Endpoints found: 2
+--------------------
+
+❌ FAILED CONNECTIONS:
+----------------------------------------
+Port: 3041
+URL: http://172.16.87.8:3041/v3/api-docs
+Status: no_data
+Error: No data received after all retry attempts
+--------------------
+Port: 3042
+URL: http://172.16.87.8:3042/v3/api-docs
+Status: no_data
+Error: No data received after all retry attempts
+--------------------
+Port: 3051
+URL: http://172.16.87.8:3051/v3/api-docs
+Status: no_data
+Error: No data received after all retry attempts
+--------------------
+Port: 3052
+URL: http://172.16.87.8:3052/v3/api-docs
+Status: no_data
+Error: No data received after all retry attempts
+--------------------
+Port: 3053
+URL: http://172.16.87.8:3053/v3/api-docs
+Status: no_data
+Error: No data received after all retry attempts
+--------------------
+Port: 3059
+URL: http://172.16.87.8:3059/v3/api-docs
+Status: no_data
+Error: No data received after all retry attempts
+--------------------
+Port: 3073
+URL: http://172.16.87.8:3073/v3/api-docs
+Status: no_data
+Error: No data received after all retry attempts
+--------------------
+Port: 3075
+URL: http://172.16.87.8:3075/v3/api-docs
+Status: no_data
+Error: No data received after all retry attempts
+--------------------
+Port: 3077
+URL: http://172.16.87.8:3077/v3/api-docs
+Status: no_data
+Error: No data received after all retry attempts
+--------------------
+Port: 3079
+URL: http://172.16.87.8:3079/v3/api-docs
+Status: no_data
+Error: No data received after all retry attempts
+--------------------
+Port: 3081
+URL: http://172.16.87.8:3081/v3/api-docs
+Status: no_data
+Error: No data received after all retry attempts
+--------------------
+Port: 3090
+URL: http://172.16.87.8:3090/v3/api-docs
+Status: no_data
+Error: No data received after all retry attempts
+--------------------
+Port: 3093
+URL: http://172.16.87.8:3093/v3/api-docs
+Status: no_data
+Error: No data received after all retry attempts
+--------------------
+
+SUMMARY:
+--------------------
+Active APIs: 38 ports
+Deprecated/Inactive: 13 ports
+
+PORTS TO CHECK MANUALLY:
+  - Port 3041: No data received after all retry attempts
+  - Port 3042: No data received after all retry attempts
+  - Port 3051: No data received after all retry attempts
+  - Port 3052: No data received after all retry attempts
+  - Port 3053: No data received after all retry attempts
+  - Port 3059: No data received after all retry attempts
+  - Port 3073: No data received after all retry attempts
+  - Port 3075: No data received after all retry attempts
+  - Port 3077: No data received after all retry attempts
+  - Port 3079: No data received after all retry attempts
+  - Port 3081: No data received after all retry attempts
+  - Port 3090: No data received after all retry attempts
+  - Port 3093: No data received after all retry attempts

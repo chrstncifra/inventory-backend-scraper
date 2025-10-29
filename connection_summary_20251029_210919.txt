@@ -1,0 +1,28 @@
+============================================================
+API CONNECTION SUMMARY REPORT
+============================================================
+Generated at: 2025-10-29 21:09:19
+Total ports configured: 3
+Successful connections: 3
+Failed connections: 0
+============================================================
+
+✅ SUCCESSFUL CONNECTIONS:
+----------------------------------------
+Port: 3026
+URL: http://172.16.87.8:3026/v3/api-docs
+Endpoints found: 7
+--------------------
+Port: 3027
+URL: http://172.16.87.8:3027/v3/api-docs
+Endpoints found: 13
+--------------------
+Port: 3029
+URL: http://172.16.87.8:3029/v3/api-docs
+Endpoints found: 6
+--------------------
+
+SUMMARY:
+--------------------
+Active APIs: 3 ports
+Deprecated/Inactive: 0 ports
