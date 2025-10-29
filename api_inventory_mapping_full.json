@@ -1,7 +1,7 @@
 {
-  "generated_at": "2025-10-29T13:13:25.564323",
+  "generated_at": "2025-10-29T13:29:33.846427",
   "source_prev_file": "api_inventory_mapping_from_excel.json",
-  "source_new_file": "api_endpoints_20251029_211324.json",
+  "source_new_file": "api_endpoints_20251029_212932.json",
   "total_mappings": 146,
   "mappings": [
     {
@@ -26,6 +26,12 @@
         "status": "unmapped",
         "notes": "/1"
       },
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
       "matched_from_prev": true,
       "prev_key": "3026|POST|/api/v1/validate"
     },
@@ -51,6 +57,12 @@
         "status": "unmapped",
         "notes": "/2"
       },
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
       "matched_from_prev": true,
       "prev_key": "3026|POST|/api/v1/user/details"
     },
@@ -76,6 +88,12 @@
         "status": "unmapped",
         "notes": "/2"
       },
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
       "matched_from_prev": true,
       "prev_key": "3026|POST|/api/v1/details"
     },
@@ -101,6 +119,12 @@
         "status": "unmapped",
         "notes": "/3"
       },
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
       "matched_from_prev": true,
       "prev_key": "3026|POST|/api/v1/createT24User"
     },
@@ -126,6 +150,12 @@
         "status": "unmapped",
         "notes": "/4"
       },
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
       "matched_from_prev": true,
       "prev_key": "3026|POST|/api/v1/createT24Customer"
     },
@@ -151,6 +181,12 @@
         "status": "unmapped",
         "notes": "/5"
       },
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
       "matched_from_prev": true,
       "prev_key": "3026|POST|/api/v1/cooling-off/inquiry"
     },
@@ -176,6 +212,12 @@
         "status": "unmapped",
         "notes": "/6"
       },
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
       "matched_from_prev": true,
       "prev_key": "3026|POST|/api/v1/contact/details"
     },
@@ -201,6 +243,12 @@
         "status": "unmapped",
         "notes": "/30"
       },
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
       "matched_from_prev": true,
       "prev_key": "3027|GET|/api/v1/"
     },
@@ -226,6 +274,12 @@
         "status": "unmapped",
         "notes": "/31"
       },
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
       "matched_from_prev": true,
       "prev_key": "3027|PUT|/api/v1/"
     },
@@ -251,6 +305,12 @@
         "status": "unmapped",
         "notes": "/32"
       },
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
       "matched_from_prev": true,
       "prev_key": "3027|POST|/api/v1/"
     },
@@ -276,6 +336,12 @@
         "status": "unmapped",
         "notes": "/33"
       },
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
       "matched_from_prev": true,
       "prev_key": "3027|POST|/api/v1/validate"
     },
@@ -301,6 +367,12 @@
         "status": "unmapped",
         "notes": "/34"
       },
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
       "matched_from_prev": true,
       "prev_key": "3027|POST|/api/v1/validate/bills"
     },
@@ -326,6 +398,12 @@
         "status": "unmapped",
         "notes": "/35"
       },
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
       "matched_from_prev": true,
       "prev_key": "3027|POST|/api/v1/pay/bills"
     },
@@ -351,6 +429,12 @@
         "status": "unmapped",
         "notes": "/36"
       },
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
       "matched_from_prev": true,
       "prev_key": "3027|POST|/api/v1/fee"
     },
@@ -376,6 +460,12 @@
         "status": "unmapped",
         "notes": "/37"
       },
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
       "matched_from_prev": true,
       "prev_key": "3027|POST|/api/v1/enrolled/biller/info"
     },
@@ -401,6 +491,12 @@
         "status": "unmapped",
         "notes": "/38"
       },
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
       "matched_from_prev": true,
       "prev_key": "3027|POST|/api/v1/delete"
     },
@@ -426,6 +522,12 @@
         "status": "unmapped",
         "notes": "/39"
       },
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
       "matched_from_prev": true,
       "prev_key": "3027|GET|/api/v1/structures"
     },
@@ -451,6 +553,12 @@
         "status": "unmapped",
         "notes": "/40"
       },
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
       "matched_from_prev": true,
       "prev_key": "3027|GET|/api/v1/lists"
     },
@@ -476,6 +584,12 @@
         "status": "unmapped",
         "notes": "/41"
       },
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
       "matched_from_prev": true,
       "prev_key": "3027|GET|/api/v1/categories"
     },
@@ -501,6 +615,12 @@
         "status": "unmapped",
         "notes": "/42"
       },
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
       "matched_from_prev": true,
       "prev_key": "3027|GET|/api/v1/{customerId}"
     },
@@ -526,6 +646,12 @@
         "status": "unmapped",
         "notes": "/7"
       },
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
       "matched_from_prev": true,
       "prev_key": "3029|POST|/api/v1/validate"
     },
@@ -551,6 +677,12 @@
         "status": "unmapped",
         "notes": "/8"
       },
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
       "matched_from_prev": true,
       "prev_key": "3029|POST|/api/v1/transfers"
     },
@@ -576,6 +708,12 @@
         "status": "unmapped",
         "notes": "/9"
       },
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
       "matched_from_prev": true,
       "prev_key": "3029|POST|/api/v1/funds/transfer/limit"
     },
@@ -601,6 +739,12 @@
         "status": "unmapped",
         "notes": "/10"
       },
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
       "matched_from_prev": true,
       "prev_key": "3029|POST|/api/v1/funds/transfer/limit/validate"
     },
@@ -626,6 +770,12 @@
         "status": "unmapped",
         "notes": "/11"
       },
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
       "matched_from_prev": true,
       "prev_key": "3029|GET|/api/v1/limits/{accountNumber}"
     },
@@ -651,6 +801,12 @@
         "status": "unmapped",
         "notes": "/12"
       },
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
       "matched_from_prev": true,
       "prev_key": "3029|GET|/api/v1/limits/increments"
     },
@@ -659,8 +815,8 @@
       "port": 3032,
       "method": "POST",
       "full_path": "/api/v1/validate",
-      "gateway_url": null,
       "operation_id": "validate",
+      "gateway_url": null,
       "name": "Time Deposit",
       "tags_title": "Time Deposit",
       "description": "",
@@ -669,7 +825,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "Time Deposit",
       "mapping": {
         "owner": "",
         "module": "",
@@ -677,16 +832,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3032|POST|/api/v1/validate"
     },
     {
       "key": "3032|POST|/api/v1/rollover",
       "port": 3032,
       "method": "POST",
       "full_path": "/api/v1/rollover",
-      "gateway_url": null,
       "operation_id": "rolloverTransaction",
+      "gateway_url": null,
       "name": "Time Deposit",
       "tags_title": "Rollover",
       "description": "",
@@ -695,7 +856,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "Rollover",
       "mapping": {
         "owner": "",
         "module": "",
@@ -703,16 +863,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3032|POST|/api/v1/rollover"
     },
     {
       "key": "3032|POST|/api/v1/rollover/validate",
       "port": 3032,
       "method": "POST",
       "full_path": "/api/v1/rollover/validate",
-      "gateway_url": null,
       "operation_id": "rolloverValidate",
+      "gateway_url": null,
       "name": "Time Deposit",
       "tags_title": "Rollover",
       "description": "",
@@ -721,7 +887,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "Rollover",
       "mapping": {
         "owner": "",
         "module": "",
@@ -729,16 +894,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3032|POST|/api/v1/rollover/validate"
     },
     {
       "key": "3032|POST|/api/v1/preterm",
       "port": 3032,
       "method": "POST",
       "full_path": "/api/v1/preterm",
-      "gateway_url": null,
       "operation_id": "pretermDetails",
+      "gateway_url": null,
       "name": "Time Deposit",
       "tags_title": "Preterm",
       "description": "",
@@ -747,7 +918,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "Preterm",
       "mapping": {
         "owner": "",
         "module": "",
@@ -755,16 +925,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3032|POST|/api/v1/preterm"
     },
     {
       "key": "3032|POST|/api/v1/preterm/validate",
       "port": 3032,
       "method": "POST",
       "full_path": "/api/v1/preterm/validate",
-      "gateway_url": null,
       "operation_id": "pretermValidate",
+      "gateway_url": null,
       "name": "Time Deposit",
       "tags_title": "Preterm",
       "description": "",
@@ -773,7 +949,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "Preterm",
       "mapping": {
         "owner": "",
         "module": "",
@@ -781,16 +956,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3032|POST|/api/v1/preterm/validate"
     },
     {
       "key": "3032|POST|/api/v1/preterm/transaction",
       "port": 3032,
       "method": "POST",
       "full_path": "/api/v1/preterm/transaction",
-      "gateway_url": null,
       "operation_id": "pretermTransaction",
+      "gateway_url": null,
       "name": "Time Deposit",
       "tags_title": "Preterm",
       "description": "",
@@ -799,7 +980,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "Preterm",
       "mapping": {
         "owner": "",
         "module": "",
@@ -807,16 +987,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3032|POST|/api/v1/preterm/transaction"
     },
     {
       "key": "3032|POST|/api/v1/preterm/partial",
       "port": 3032,
       "method": "POST",
       "full_path": "/api/v1/preterm/partial",
-      "gateway_url": null,
       "operation_id": "pretermPartialDetails",
+      "gateway_url": null,
       "name": "Time Deposit",
       "tags_title": "Partial Preterm",
       "description": "",
@@ -825,7 +1011,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "Partial Preterm",
       "mapping": {
         "owner": "",
         "module": "",
@@ -833,16 +1018,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3032|POST|/api/v1/preterm/partial"
     },
     {
       "key": "3032|POST|/api/v1/preterm/partial/validate",
       "port": 3032,
       "method": "POST",
       "full_path": "/api/v1/preterm/partial/validate",
-      "gateway_url": null,
       "operation_id": "pretermPartialValidate",
+      "gateway_url": null,
       "name": "Time Deposit",
       "tags_title": "Partial Preterm",
       "description": "",
@@ -851,7 +1042,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "Partial Preterm",
       "mapping": {
         "owner": "",
         "module": "",
@@ -859,16 +1049,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3032|POST|/api/v1/preterm/partial/validate"
     },
     {
       "key": "3032|POST|/api/v1/preterm/partial/transaction",
       "port": 3032,
       "method": "POST",
       "full_path": "/api/v1/preterm/partial/transaction",
-      "gateway_url": null,
       "operation_id": "pretermPartialTransaction",
+      "gateway_url": null,
       "name": "Time Deposit",
       "tags_title": "Partial Preterm",
       "description": "",
@@ -877,7 +1073,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "Partial Preterm",
       "mapping": {
         "owner": "",
         "module": "",
@@ -885,16 +1080,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3032|POST|/api/v1/preterm/partial/transaction"
     },
     {
       "key": "3032|POST|/api/v1/payment/details",
       "port": 3032,
       "method": "POST",
       "full_path": "/api/v1/payment/details",
-      "gateway_url": null,
       "operation_id": "paymentDetails",
+      "gateway_url": null,
       "name": "Time Deposit",
       "tags_title": "Payment",
       "description": "",
@@ -903,7 +1104,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "Payment",
       "mapping": {
         "owner": "",
         "module": "",
@@ -911,16 +1111,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3032|POST|/api/v1/payment/details"
     },
     {
       "key": "3032|POST|/api/v1/interests/computation",
       "port": 3032,
       "method": "POST",
       "full_path": "/api/v1/interests/computation",
-      "gateway_url": null,
       "operation_id": "computeInterestRate",
+      "gateway_url": null,
       "name": "Time Deposit",
       "tags_title": "Interest",
       "description": "",
@@ -929,7 +1135,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "Interest",
       "mapping": {
         "owner": "",
         "module": "",
@@ -937,16 +1142,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3032|POST|/api/v1/interests/computation"
     },
     {
       "key": "3032|POST|/api/v1/interest/rate",
       "port": 3032,
       "method": "POST",
       "full_path": "/api/v1/interest/rate",
-      "gateway_url": null,
       "operation_id": "interestRate",
+      "gateway_url": null,
       "name": "Time Deposit",
       "tags_title": "Interest",
       "description": "",
@@ -955,7 +1166,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "Interest",
       "mapping": {
         "owner": "",
         "module": "",
@@ -963,16 +1173,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3032|POST|/api/v1/interest/rate"
     },
     {
       "key": "3032|POST|/api/v1/arrangements",
       "port": 3032,
       "method": "POST",
       "full_path": "/api/v1/arrangements",
-      "gateway_url": null,
       "operation_id": "tdarrangements",
+      "gateway_url": null,
       "name": "Time Deposit",
       "tags_title": "Arrangement",
       "description": "",
@@ -981,7 +1197,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "Arrangement",
       "mapping": {
         "owner": "",
         "module": "",
@@ -989,16 +1204,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3032|POST|/api/v1/arrangements"
     },
     {
       "key": "3032|POST|/api/v1/",
       "port": 3032,
       "method": "POST",
       "full_path": "/api/v1/",
-      "gateway_url": null,
       "operation_id": "create",
+      "gateway_url": null,
       "name": "Time Deposit",
       "tags_title": "Time Deposit",
       "description": "",
@@ -1007,7 +1228,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "Time Deposit",
       "mapping": {
         "owner": "",
         "module": "",
@@ -1015,16 +1235,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3032|POST|/api/v1/"
     },
     {
       "key": "3032|GET|/api/v1/{arrangement}",
       "port": 3032,
       "method": "GET",
       "full_path": "/api/v1/{arrangement}",
-      "gateway_url": null,
       "operation_id": "getTdArrangements",
+      "gateway_url": null,
       "name": "Time Deposit",
       "tags_title": "Arrangement",
       "description": "",
@@ -1033,7 +1259,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "Arrangement",
       "mapping": {
         "owner": "",
         "module": "",
@@ -1041,16 +1266,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3032|GET|/api/v1/{arrangement}"
     },
     {
       "key": "3033|POST|/api/v1/validate",
       "port": 3033,
       "method": "POST",
       "full_path": "/api/v1/validate",
-      "gateway_url": null,
       "operation_id": "swiftValidateTransaction",
+      "gateway_url": null,
       "name": "Fund Transfers (SWIFT)",
       "tags_title": "Fund Transfers",
       "description": "",
@@ -1059,7 +1290,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "Fund Transfers",
       "mapping": {
         "owner": "",
         "module": "",
@@ -1067,16 +1297,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3033|POST|/api/v1/validate"
     },
     {
       "key": "3033|POST|/api/v1/swift",
       "port": 3033,
       "method": "POST",
       "full_path": "/api/v1/swift",
-      "gateway_url": null,
       "operation_id": "swiftFundTransfer",
+      "gateway_url": null,
       "name": "Fund Transfers (SWIFT)",
       "tags_title": "Fund Transfers",
       "description": "",
@@ -1085,7 +1321,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "Fund Transfers",
       "mapping": {
         "owner": "",
         "module": "",
@@ -1093,16 +1328,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3033|POST|/api/v1/swift"
     },
     {
       "key": "3033|GET|/api/v1/swift/libraries/countries",
       "port": 3033,
       "method": "GET",
       "full_path": "/api/v1/swift/libraries/countries",
-      "gateway_url": null,
       "operation_id": "swiftCountryList",
+      "gateway_url": null,
       "name": "Fund Transfers (SWIFT)",
       "tags_title": "Fund Transfers",
       "description": "",
@@ -1111,7 +1352,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "Fund Transfers",
       "mapping": {
         "owner": "",
         "module": "",
@@ -1119,16 +1359,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3033|GET|/api/v1/swift/libraries/countries"
     },
     {
       "key": "3033|GET|/api/v1/swift/libraries/bic",
       "port": 3033,
       "method": "GET",
       "full_path": "/api/v1/swift/libraries/bic",
-      "gateway_url": null,
       "operation_id": "swiftBICList",
+      "gateway_url": null,
       "name": "Fund Transfers (SWIFT)",
       "tags_title": "Fund Transfers",
       "description": "",
@@ -1137,7 +1383,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "Fund Transfers",
       "mapping": {
         "owner": "",
         "module": "",
@@ -1145,16 +1390,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3033|GET|/api/v1/swift/libraries/bic"
     },
     {
       "key": "3034|POST|/api/v1/validate",
       "port": 3034,
       "method": "POST",
       "full_path": "/api/v1/validate",
-      "gateway_url": null,
       "operation_id": "validateTransaction",
+      "gateway_url": null,
       "name": "Fund Transfers (PDDTS)",
       "tags_title": "Fund Transfers",
       "description": "",
@@ -1163,7 +1414,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "Fund Transfers",
       "mapping": {
         "owner": "",
         "module": "",
@@ -1171,16 +1421,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3034|POST|/api/v1/validate"
     },
     {
       "key": "3034|POST|/api/v1/transfers",
       "port": 3034,
       "method": "POST",
       "full_path": "/api/v1/transfers",
-      "gateway_url": null,
       "operation_id": "fundTransfer",
+      "gateway_url": null,
       "name": "Fund Transfers (PDDTS)",
       "tags_title": "Fund Transfers",
       "description": "",
@@ -1189,7 +1445,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "Fund Transfers",
       "mapping": {
         "owner": "",
         "module": "",
@@ -1197,16 +1452,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3034|POST|/api/v1/transfers"
     },
     {
       "key": "3035|POST|/api/v1/validate",
       "port": 3035,
       "method": "POST",
       "full_path": "/api/v1/validate",
-      "gateway_url": null,
       "operation_id": "bankGenieValidateAuthenticityCheck",
+      "gateway_url": null,
       "name": "Mobile Check",
       "tags_title": "Mobile Check",
       "description": "",
@@ -1215,7 +1476,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "Mobile Check",
       "mapping": {
         "owner": "",
         "module": "",
@@ -1223,16 +1483,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3035|POST|/api/v1/validate"
     },
     {
       "key": "3035|POST|/api/v1/submit",
       "port": 3035,
       "method": "POST",
       "full_path": "/api/v1/submit",
-      "gateway_url": null,
       "operation_id": "bankGenieSubmitCheck",
+      "gateway_url": null,
       "name": "Mobile Check",
       "tags_title": "Mobile Check",
       "description": "",
@@ -1241,7 +1507,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "Mobile Check",
       "mapping": {
         "owner": "",
         "module": "",
@@ -1249,16 +1514,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3035|POST|/api/v1/submit"
     },
     {
       "key": "3035|POST|/api/v1/getImage",
       "port": 3035,
       "method": "POST",
       "full_path": "/api/v1/getImage",
-      "gateway_url": null,
       "operation_id": "bankGenieGetImage",
+      "gateway_url": null,
       "name": "Mobile Check",
       "tags_title": "Mobile Check",
       "description": "",
@@ -1267,7 +1538,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "Mobile Check",
       "mapping": {
         "owner": "",
         "module": "",
@@ -1275,16 +1545,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3035|POST|/api/v1/getImage"
     },
     {
       "key": "3035|POST|/api/v1/History",
       "port": 3035,
       "method": "POST",
       "full_path": "/api/v1/History",
-      "gateway_url": null,
       "operation_id": "bankGenieTraceCheck",
+      "gateway_url": null,
       "name": "Mobile Check",
       "tags_title": "Mobile Check",
       "description": "",
@@ -1293,7 +1569,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "Mobile Check",
       "mapping": {
         "owner": "",
         "module": "",
@@ -1301,16 +1576,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3035|POST|/api/v1/History"
     },
     {
       "key": "3036|POST|/accounts/v1/retail/list",
       "port": 3036,
       "method": "POST",
       "full_path": "/accounts/v1/retail/list",
-      "gateway_url": null,
       "operation_id": "list",
+      "gateway_url": null,
       "name": "Accounts",
       "tags_title": "Accounts List",
       "description": "",
@@ -1319,7 +1600,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "Accounts List",
       "mapping": {
         "owner": "",
         "module": "",
@@ -1327,16 +1607,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3036|POST|/accounts/v1/retail/list"
     },
     {
       "key": "3036|POST|/accounts/v1/list",
       "port": 3036,
       "method": "POST",
       "full_path": "/accounts/v1/list",
-      "gateway_url": null,
       "operation_id": "list_1",
+      "gateway_url": null,
       "name": "Accounts",
       "tags_title": "Accounts List",
       "description": "",
@@ -1345,7 +1631,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "Accounts List",
       "mapping": {
         "owner": "",
         "module": "",
@@ -1353,16 +1638,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3036|POST|/accounts/v1/list"
     },
     {
       "key": "3036|POST|/accounts/v1/enquiry",
       "port": 3036,
       "method": "POST",
       "full_path": "/accounts/v1/enquiry",
-      "gateway_url": null,
       "operation_id": "enquiry",
+      "gateway_url": null,
       "name": "Accounts",
       "tags_title": "Accounts Login Enquiry",
       "description": "",
@@ -1371,7 +1662,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "Accounts Login Enquiry",
       "mapping": {
         "owner": "",
         "module": "",
@@ -1379,16 +1669,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3036|POST|/accounts/v1/enquiry"
     },
     {
       "key": "3038|POST|/api/v1/funds/validate",
       "port": 3038,
       "method": "POST",
       "full_path": "/api/v1/funds/validate",
-      "gateway_url": null,
       "operation_id": "validate",
+      "gateway_url": null,
       "name": "Fund Transfers (EastWest)",
       "tags_title": "Fund Transfers",
       "description": "",
@@ -1397,7 +1693,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "Fund Transfers",
       "mapping": {
         "owner": "",
         "module": "",
@@ -1405,16 +1700,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3038|POST|/api/v1/funds/validate"
     },
     {
       "key": "3038|POST|/api/v1/funds/transfers",
       "port": 3038,
       "method": "POST",
       "full_path": "/api/v1/funds/transfers",
-      "gateway_url": null,
       "operation_id": "transfers",
+      "gateway_url": null,
       "name": "Fund Transfers (EastWest)",
       "tags_title": "Fund Transfers",
       "description": "",
@@ -1423,7 +1724,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "Fund Transfers",
       "mapping": {
         "owner": "",
         "module": "",
@@ -1431,16 +1731,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3038|POST|/api/v1/funds/transfers"
     },
     {
       "key": "3038|POST|/api/v1/funds/transfers-async",
       "port": 3038,
       "method": "POST",
       "full_path": "/api/v1/funds/transfers-async",
-      "gateway_url": null,
       "operation_id": "transfersAsync",
+      "gateway_url": null,
       "name": "Fund Transfers (EastWest)",
       "tags_title": "Fund Transfers",
       "description": "",
@@ -1449,7 +1755,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "Fund Transfers",
       "mapping": {
         "owner": "",
         "module": "",
@@ -1457,16 +1762,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3038|POST|/api/v1/funds/transfers-async"
     },
     {
       "key": "3039|PUT|/api/v1/update/information",
       "port": 3039,
       "method": "PUT",
       "full_path": "/api/v1/update/information",
-      "gateway_url": null,
       "operation_id": "updateLinkInformation",
+      "gateway_url": null,
       "name": "Libraries",
       "tags_title": "Link Information",
       "description": "",
@@ -1475,7 +1786,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "Link Information",
       "mapping": {
         "owner": "",
         "module": "",
@@ -1483,16 +1793,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3039|PUT|/api/v1/update/information"
     },
     {
       "key": "3039|PUT|/api/v1/libraries/update/bank/information",
       "port": 3039,
       "method": "PUT",
       "full_path": "/api/v1/libraries/update/bank/information",
-      "gateway_url": null,
       "operation_id": "updateBankInformation",
+      "gateway_url": null,
       "name": "Libraries",
       "tags_title": "Local Bank Information",
       "description": "",
@@ -1501,7 +1817,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "Local Bank Information",
       "mapping": {
         "owner": "",
         "module": "",
@@ -1509,16 +1824,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3039|PUT|/api/v1/libraries/update/bank/information"
     },
     {
       "key": "3039|POST|/api/v1/link/information",
       "port": 3039,
       "method": "POST",
       "full_path": "/api/v1/link/information",
-      "gateway_url": null,
       "operation_id": "linkInformation",
+      "gateway_url": null,
       "name": "Libraries",
       "tags_title": "Link Information",
       "description": "",
@@ -1527,7 +1848,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "Link Information",
       "mapping": {
         "owner": "",
         "module": "",
@@ -1535,16 +1855,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3039|POST|/api/v1/link/information"
     },
     {
       "key": "3039|POST|/api/v1/libraries/soa",
       "port": 3039,
       "method": "POST",
       "full_path": "/api/v1/libraries/soa",
-      "gateway_url": null,
       "operation_id": "getSOAFile",
+      "gateway_url": null,
       "name": "Libraries",
       "tags_title": "Statement of Account",
       "description": "",
@@ -1553,7 +1879,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "Statement of Account",
       "mapping": {
         "owner": "",
         "module": "",
@@ -1561,16 +1886,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3039|POST|/api/v1/libraries/soa"
     },
     {
       "key": "3039|POST|/api/v1/libraries/add/bank/information",
       "port": 3039,
       "method": "POST",
       "full_path": "/api/v1/libraries/add/bank/information",
-      "gateway_url": null,
       "operation_id": "addBankInformation",
+      "gateway_url": null,
       "name": "Libraries",
       "tags_title": "Local Bank Information",
       "description": "",
@@ -1579,7 +1910,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "Local Bank Information",
       "mapping": {
         "owner": "",
         "module": "",
@@ -1587,16 +1917,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3039|POST|/api/v1/libraries/add/bank/information"
     },
     {
       "key": "3039|POST|/api/v1/add/information",
       "port": 3039,
       "method": "POST",
       "full_path": "/api/v1/add/information",
-      "gateway_url": null,
       "operation_id": "addLinkInformation",
+      "gateway_url": null,
       "name": "Libraries",
       "tags_title": "Link Information",
       "description": "",
@@ -1605,7 +1941,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "Link Information",
       "mapping": {
         "owner": "",
         "module": "",
@@ -1613,16 +1948,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3039|POST|/api/v1/add/information"
     },
     {
       "key": "3039|GET|/api/v1/libraries/bank/lists",
       "port": 3039,
       "method": "GET",
       "full_path": "/api/v1/libraries/bank/lists",
-      "gateway_url": null,
       "operation_id": "bankList",
+      "gateway_url": null,
       "name": "Libraries",
       "tags_title": "Local Bank Information",
       "description": "",
@@ -1631,7 +1972,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "Local Bank Information",
       "mapping": {
         "owner": "",
         "module": "",
@@ -1639,16 +1979,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3039|GET|/api/v1/libraries/bank/lists"
     },
     {
       "key": "3040|PUT|/api/v1/update",
       "port": 3040,
       "method": "PUT",
       "full_path": "/api/v1/update",
-      "gateway_url": null,
       "operation_id": "put",
+      "gateway_url": null,
       "name": "Client Registry",
       "tags_title": "Client Registry",
       "description": "",
@@ -1657,7 +2003,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "Client Registry",
       "mapping": {
         "owner": "",
         "module": "",
@@ -1665,16 +2010,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3040|PUT|/api/v1/update"
     },
     {
       "key": "3040|POST|/api/v1/inquire",
       "port": 3040,
       "method": "POST",
       "full_path": "/api/v1/inquire",
-      "gateway_url": null,
       "operation_id": "inquire",
+      "gateway_url": null,
       "name": "Client Registry",
       "tags_title": "Client Registry",
       "description": "",
@@ -1683,7 +2034,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "Client Registry",
       "mapping": {
         "owner": "",
         "module": "",
@@ -1691,16 +2041,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3040|POST|/api/v1/inquire"
     },
     {
       "key": "3040|POST|/api/v1/add",
       "port": 3040,
       "method": "POST",
       "full_path": "/api/v1/add",
-      "gateway_url": null,
       "operation_id": "add",
+      "gateway_url": null,
       "name": "Client Registry",
       "tags_title": "Client Registry",
       "description": "",
@@ -1709,7 +2065,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "Client Registry",
       "mapping": {
         "owner": "",
         "module": "",
@@ -1717,16 +2072,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3040|POST|/api/v1/add"
     },
     {
       "key": "3043|POST|/api/v1/sms/send",
       "port": 3043,
       "method": "POST",
       "full_path": "/api/v1/sms/send",
-      "gateway_url": null,
       "operation_id": "sendSMS",
+      "gateway_url": null,
       "name": "Notifications Services",
       "tags_title": "SMS",
       "description": "",
@@ -1735,7 +2096,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "SMS",
       "mapping": {
         "owner": "",
         "module": "",
@@ -1743,16 +2103,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3043|POST|/api/v1/sms/send"
     },
     {
       "key": "3043|POST|/api/v1/sms/send/status",
       "port": 3043,
       "method": "POST",
       "full_path": "/api/v1/sms/send/status",
-      "gateway_url": null,
       "operation_id": "inquireStatus",
+      "gateway_url": null,
       "name": "Notifications Services",
       "tags_title": "SMS",
       "description": "",
@@ -1761,7 +2127,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "SMS",
       "mapping": {
         "owner": "",
         "module": "",
@@ -1769,16 +2134,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3043|POST|/api/v1/sms/send/status"
     },
     {
       "key": "3043|POST|/api/v1/email/send",
       "port": 3043,
       "method": "POST",
       "full_path": "/api/v1/email/send",
-      "gateway_url": null,
       "operation_id": "sendSMS_1",
+      "gateway_url": null,
       "name": "Notifications Services",
       "tags_title": "Email",
       "description": "",
@@ -1787,7 +2158,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "Email",
       "mapping": {
         "owner": "",
         "module": "",
@@ -1795,16 +2165,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3043|POST|/api/v1/email/send"
     },
     {
       "key": "3043|POST|/api/v1/email/send-with-attachments",
       "port": 3043,
       "method": "POST",
       "full_path": "/api/v1/email/send-with-attachments",
-      "gateway_url": null,
       "operation_id": "sendSMSWithAttachments",
+      "gateway_url": null,
       "name": "Notifications Services",
       "tags_title": "Email",
       "description": "",
@@ -1813,7 +2189,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "Email",
       "mapping": {
         "owner": "",
         "module": "",
@@ -1821,16 +2196,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3043|POST|/api/v1/email/send-with-attachments"
     },
     {
       "key": "3044|POST|/api/v1/transactions",
       "port": 3044,
       "method": "POST",
       "full_path": "/api/v1/transactions",
-      "gateway_url": null,
       "operation_id": "depositAccountViewTransactionHistory",
+      "gateway_url": null,
       "name": "Deposit Account",
       "tags_title": "Accounts",
       "description": "",
@@ -1839,7 +2220,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "Accounts",
       "mapping": {
         "owner": "",
         "module": "",
@@ -1847,16 +2227,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3044|POST|/api/v1/transactions"
     },
     {
       "key": "3044|POST|/api/v1/debit/validate",
       "port": 3044,
       "method": "POST",
       "full_path": "/api/v1/debit/validate",
-      "gateway_url": null,
       "operation_id": "validateCardPIN",
+      "gateway_url": null,
       "name": "Deposit Account",
       "tags_title": "Accounts",
       "description": "",
@@ -1865,7 +2251,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "Accounts",
       "mapping": {
         "owner": "",
         "module": "",
@@ -1873,16 +2258,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3044|POST|/api/v1/debit/validate"
     },
     {
       "key": "3044|POST|/api/v1/casa/accounts/validate",
       "port": 3044,
       "method": "POST",
       "full_path": "/api/v1/casa/accounts/validate",
-      "gateway_url": null,
       "operation_id": "casaAccountValidation",
+      "gateway_url": null,
       "name": "Deposit Account",
       "tags_title": "Accounts",
       "description": "",
@@ -1891,7 +2282,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "Accounts",
       "mapping": {
         "owner": "",
         "module": "",
@@ -1899,16 +2289,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3044|POST|/api/v1/casa/accounts/validate"
     },
     {
       "key": "3044|POST|/api/v1/accounts/status",
       "port": 3044,
       "method": "POST",
       "full_path": "/api/v1/accounts/status",
-      "gateway_url": null,
       "operation_id": "inquireAccountStatus",
+      "gateway_url": null,
       "name": "Deposit Account",
       "tags_title": "Accounts",
       "description": "",
@@ -1917,7 +2313,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "Accounts",
       "mapping": {
         "owner": "",
         "module": "",
@@ -1925,16 +2320,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3044|POST|/api/v1/accounts/status"
     },
     {
       "key": "3044|POST|/api/v1/accounts/deposits",
       "port": 3044,
       "method": "POST",
       "full_path": "/api/v1/accounts/deposits",
-      "gateway_url": null,
       "operation_id": "inquireDepositAccount",
+      "gateway_url": null,
       "name": "Deposit Account",
       "tags_title": "Accounts",
       "description": "",
@@ -1943,7 +2344,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "Accounts",
       "mapping": {
         "owner": "",
         "module": "",
@@ -1951,16 +2351,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3044|POST|/api/v1/accounts/deposits"
     },
     {
       "key": "3044|GET|/api/v1/{accountNumber}",
       "port": 3044,
       "method": "GET",
       "full_path": "/api/v1/{accountNumber}",
-      "gateway_url": null,
       "operation_id": "customerInquiry",
+      "gateway_url": null,
       "name": "Deposit Account",
       "tags_title": "Accounts",
       "description": "",
@@ -1969,7 +2375,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "Accounts",
       "mapping": {
         "owner": "",
         "module": "",
@@ -1977,8 +2382,14 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3044|GET|/api/v1/{accountNumber}"
     },
     {
       "key": "3045|PUT|/api/v1/cards/status",
@@ -2002,6 +2413,12 @@
         "status": "unmapped",
         "notes": "/500"
       },
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
       "matched_from_prev": true,
       "prev_key": "3045|PUT|/api/v1/cards/status"
     },
@@ -2027,6 +2444,12 @@
         "status": "unmapped",
         "notes": "/501"
       },
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
       "matched_from_prev": true,
       "prev_key": "3045|PUT|/api/v1/cards/pin"
     },
@@ -2052,6 +2475,12 @@
         "status": "unmapped",
         "notes": "/502"
       },
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
       "matched_from_prev": true,
       "prev_key": "3045|POST|/api/v1/validate"
     },
@@ -2077,6 +2506,12 @@
         "status": "unmapped",
         "notes": "/503"
       },
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
       "matched_from_prev": true,
       "prev_key": "3045|POST|/api/v1/cards/details"
     },
@@ -2102,6 +2537,12 @@
         "status": "unmapped",
         "notes": "/504"
       },
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
       "matched_from_prev": true,
       "prev_key": "3045|POST|/api/v1/cards/creation"
     },
@@ -2127,6 +2568,12 @@
         "status": "unmapped",
         "notes": "/505"
       },
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
       "matched_from_prev": true,
       "prev_key": "3045|POST|/api/v1/cardlists"
     },
@@ -2135,8 +2582,8 @@
       "port": 3046,
       "method": "POST",
       "full_path": "/rsa/v1/decryption",
-      "gateway_url": null,
       "operation_id": "decryption",
+      "gateway_url": null,
       "name": "RSA Services",
       "tags_title": "RSA Services",
       "description": "",
@@ -2145,7 +2592,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "RSA Services",
       "mapping": {
         "owner": "",
         "module": "",
@@ -2153,16 +2599,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3046|POST|/rsa/v1/decryption"
     },
     {
       "key": "3046|GET|/rsa/v1/keys",
       "port": 3046,
       "method": "GET",
       "full_path": "/rsa/v1/keys",
-      "gateway_url": null,
       "operation_id": "keys",
+      "gateway_url": null,
       "name": "RSA Services",
       "tags_title": "RSA Services",
       "description": "",
@@ -2171,7 +2623,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "RSA Services",
       "mapping": {
         "owner": "",
         "module": "",
@@ -2179,16 +2630,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3046|GET|/rsa/v1/keys"
     },
     {
       "key": "3046|GET|/rsa/v1/generate",
       "port": 3046,
       "method": "GET",
       "full_path": "/rsa/v1/generate",
-      "gateway_url": null,
       "operation_id": "generate",
+      "gateway_url": null,
       "name": "RSA Services",
       "tags_title": "RSA Services",
       "description": "",
@@ -2197,7 +2654,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "RSA Services",
       "mapping": {
         "owner": "",
         "module": "",
@@ -2205,16 +2661,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3046|GET|/rsa/v1/generate"
     },
     {
       "key": "3047|POST|/api/v1/validate",
       "port": 3047,
       "method": "POST",
       "full_path": "/api/v1/validate",
-      "gateway_url": null,
       "operation_id": "validate",
+      "gateway_url": null,
       "name": "Fund Transfers (KOMO)",
       "tags_title": "Fund Transfers",
       "description": "",
@@ -2223,7 +2685,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "Fund Transfers",
       "mapping": {
         "owner": "",
         "module": "",
@@ -2231,16 +2692,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3047|POST|/api/v1/validate"
     },
     {
       "key": "3047|POST|/api/v1/transfers",
       "port": 3047,
       "method": "POST",
       "full_path": "/api/v1/transfers",
-      "gateway_url": null,
       "operation_id": "transfers",
+      "gateway_url": null,
       "name": "Fund Transfers (KOMO)",
       "tags_title": "Fund Transfers",
       "description": "",
@@ -2249,7 +2716,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "Fund Transfers",
       "mapping": {
         "owner": "",
         "module": "",
@@ -2257,16 +2723,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3047|POST|/api/v1/transfers"
     },
     {
       "key": "3048|POST|/api/v1/validate",
       "port": 3048,
       "method": "POST",
       "full_path": "/api/v1/validate",
-      "gateway_url": null,
       "operation_id": "validate",
+      "gateway_url": null,
       "name": "Fund Transfers (InstaPay)",
       "tags_title": "Fund Transfers",
       "description": "",
@@ -2275,7 +2747,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "Fund Transfers",
       "mapping": {
         "owner": "",
         "module": "",
@@ -2283,16 +2754,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3048|POST|/api/v1/validate"
     },
     {
       "key": "3048|POST|/api/v1/qr/decode",
       "port": 3048,
       "method": "POST",
       "full_path": "/api/v1/qr/decode",
-      "gateway_url": null,
       "operation_id": "decodeQrCode",
+      "gateway_url": null,
       "name": "Fund Transfers (InstaPay)",
       "tags_title": "Fund Transfers",
       "description": "",
@@ -2301,7 +2778,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "Fund Transfers",
       "mapping": {
         "owner": "",
         "module": "",
@@ -2309,16 +2785,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3048|POST|/api/v1/qr/decode"
     },
     {
       "key": "3048|POST|/api/v1/qr/code",
       "port": 3048,
       "method": "POST",
       "full_path": "/api/v1/qr/code",
-      "gateway_url": null,
       "operation_id": "qrCode",
+      "gateway_url": null,
       "name": "Fund Transfers (InstaPay)",
       "tags_title": "Fund Transfers",
       "description": "",
@@ -2327,7 +2809,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "Fund Transfers",
       "mapping": {
         "owner": "",
         "module": "",
@@ -2335,16 +2816,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3048|POST|/api/v1/qr/code"
     },
     {
       "key": "3048|POST|/api/v1/",
       "port": 3048,
       "method": "POST",
       "full_path": "/api/v1/",
-      "gateway_url": null,
       "operation_id": "transfers",
+      "gateway_url": null,
       "name": "Fund Transfers (InstaPay)",
       "tags_title": "Fund Transfers",
       "description": "",
@@ -2353,7 +2840,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "Fund Transfers",
       "mapping": {
         "owner": "",
         "module": "",
@@ -2361,16 +2847,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3048|POST|/api/v1/"
     },
     {
       "key": "3054|POST|/api/v1/decryption",
       "port": 3054,
       "method": "POST",
       "full_path": "/api/v1/decryption",
-      "gateway_url": null,
       "operation_id": "decryption",
+      "gateway_url": null,
       "name": "RSA Services",
       "tags_title": "RSA Services",
       "description": "",
@@ -2379,7 +2871,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "RSA Services",
       "mapping": {
         "owner": "",
         "module": "",
@@ -2387,16 +2878,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3054|POST|/api/v1/decryption"
     },
     {
       "key": "3054|GET|/api/v1/retrieve-keys",
       "port": 3054,
       "method": "GET",
       "full_path": "/api/v1/retrieve-keys",
-      "gateway_url": null,
       "operation_id": "getPublicKey",
+      "gateway_url": null,
       "name": "RSA Services",
       "tags_title": "RSA Services",
       "description": "",
@@ -2405,7 +2902,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "RSA Services",
       "mapping": {
         "owner": "",
         "module": "",
@@ -2413,16 +2909,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3054|GET|/api/v1/retrieve-keys"
     },
     {
       "key": "3054|GET|/api/v1/keys",
       "port": 3054,
       "method": "GET",
       "full_path": "/api/v1/keys",
-      "gateway_url": null,
       "operation_id": "keys",
+      "gateway_url": null,
       "name": "RSA Services",
       "tags_title": "RSA Services",
       "description": "",
@@ -2431,7 +2933,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "RSA Services",
       "mapping": {
         "owner": "",
         "module": "",
@@ -2439,16 +2940,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3054|GET|/api/v1/keys"
     },
     {
       "key": "3055|POST|/qrph/v1/qr/decode",
       "port": 3055,
       "method": "POST",
       "full_path": "/qrph/v1/qr/decode",
-      "gateway_url": null,
       "operation_id": "qrDecode",
+      "gateway_url": null,
       "name": "QR API",
       "tags_title": "QR Payment",
       "description": "",
@@ -2457,7 +2964,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "QR Payment",
       "mapping": {
         "owner": "",
         "module": "",
@@ -2465,16 +2971,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3055|POST|/qrph/v1/qr/decode"
     },
     {
       "key": "3055|POST|/qrph/v1/qr/code",
       "port": 3055,
       "method": "POST",
       "full_path": "/qrph/v1/qr/code",
-      "gateway_url": null,
       "operation_id": "qrGenerate",
+      "gateway_url": null,
       "name": "QR API",
       "tags_title": "QR Payment",
       "description": "",
@@ -2483,7 +2995,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "QR Payment",
       "mapping": {
         "owner": "",
         "module": "",
@@ -2491,16 +3002,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3055|POST|/qrph/v1/qr/code"
     },
     {
       "key": "3055|POST|/api/v1/payments",
       "port": 3055,
       "method": "POST",
       "full_path": "/api/v1/payments",
-      "gateway_url": null,
       "operation_id": "transaction",
+      "gateway_url": null,
       "name": "QR API",
       "tags_title": "Merchant Payment",
       "description": "",
@@ -2509,7 +3026,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "Merchant Payment",
       "mapping": {
         "owner": "",
         "module": "",
@@ -2517,16 +3033,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3055|POST|/api/v1/payments"
     },
     {
       "key": "3056|POST|/endpointName",
       "port": 3056,
       "method": "POST",
       "full_path": "/endpointName",
-      "gateway_url": null,
       "operation_id": "endpointName",
+      "gateway_url": null,
       "name": "Test Repository Demo - Orig",
       "tags_title": "Tag Name",
       "description": "",
@@ -2535,7 +3057,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "Tag Name",
       "mapping": {
         "owner": "",
         "module": "",
@@ -2543,16 +3064,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3056|POST|/endpointName"
     },
     {
       "key": "3058|POST|/api/v1/inquire/status",
       "port": 3058,
       "method": "POST",
       "full_path": "/api/v1/inquire/status",
-      "gateway_url": null,
       "operation_id": "inquireStatus",
+      "gateway_url": null,
       "name": "Fund Transfer Status",
       "tags_title": "Inquire Fund Transfer Status",
       "description": "",
@@ -2561,7 +3088,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "Inquire Fund Transfer Status",
       "mapping": {
         "owner": "",
         "module": "",
@@ -2569,16 +3095,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3058|POST|/api/v1/inquire/status"
     },
     {
       "key": "3060|POST|/api/v1/securities",
       "port": 3060,
       "method": "POST",
       "full_path": "/api/v1/securities",
-      "gateway_url": null,
       "operation_id": "securities",
+      "gateway_url": null,
       "name": "Investment Products",
       "tags_title": "Investments Products",
       "description": "",
@@ -2587,7 +3119,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "Investments Products",
       "mapping": {
         "owner": "",
         "module": "",
@@ -2595,16 +3126,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3060|POST|/api/v1/securities"
     },
     {
       "key": "3060|POST|/api/v1/money-market",
       "port": 3060,
       "method": "POST",
       "full_path": "/api/v1/money-market",
-      "gateway_url": null,
       "operation_id": "moneyMarket",
+      "gateway_url": null,
       "name": "Investment Products",
       "tags_title": "Investments Products",
       "description": "",
@@ -2613,7 +3150,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "Investments Products",
       "mapping": {
         "owner": "",
         "module": "",
@@ -2621,16 +3157,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3060|POST|/api/v1/money-market"
     },
     {
       "key": "3060|POST|/api/v1/fx",
       "port": 3060,
       "method": "POST",
       "full_path": "/api/v1/fx",
-      "gateway_url": null,
       "operation_id": "forex",
+      "gateway_url": null,
       "name": "Investment Products",
       "tags_title": "Investments Products",
       "description": "",
@@ -2639,7 +3181,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "Investments Products",
       "mapping": {
         "owner": "",
         "module": "",
@@ -2647,16 +3188,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3060|POST|/api/v1/fx"
     },
     {
       "key": "3071|POST|/api/v1/transactional",
       "port": 3071,
       "method": "POST",
       "full_path": "/api/v1/transactional",
-      "gateway_url": null,
       "operation_id": "transaction",
+      "gateway_url": null,
       "name": "Fraud Detection System",
       "tags_title": "Fraud Detection System Transaction",
       "description": "",
@@ -2665,7 +3212,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "Fraud Detection System Transaction",
       "mapping": {
         "owner": "",
         "module": "",
@@ -2673,16 +3219,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3071|POST|/api/v1/transactional"
     },
     {
       "key": "3071|POST|/api/v1/non-monetary",
       "port": 3071,
       "method": "POST",
       "full_path": "/api/v1/non-monetary",
-      "gateway_url": null,
       "operation_id": "non",
+      "gateway_url": null,
       "name": "Fraud Detection System",
       "tags_title": "Fraud Detection System Non-monetary",
       "description": "",
@@ -2691,7 +3243,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "Fraud Detection System Non-monetary",
       "mapping": {
         "owner": "",
         "module": "",
@@ -2699,16 +3250,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3071|POST|/api/v1/non-monetary"
     },
     {
       "key": "3071|POST|/api/v1/log-failed-transaction",
       "port": 3071,
       "method": "POST",
       "full_path": "/api/v1/log-failed-transaction",
-      "gateway_url": null,
       "operation_id": "log",
+      "gateway_url": null,
       "name": "Fraud Detection System",
       "tags_title": "Fraud Detection System Log Failed Transaction",
       "description": "",
@@ -2717,7 +3274,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "Fraud Detection System Log Failed Transaction",
       "mapping": {
         "owner": "",
         "module": "",
@@ -2725,16 +3281,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3071|POST|/api/v1/log-failed-transaction"
     },
     {
       "key": "3074|POST|/api/v1/sms/send",
       "port": 3074,
       "method": "POST",
       "full_path": "/api/v1/sms/send",
-      "gateway_url": null,
       "operation_id": "sendSMS",
+      "gateway_url": null,
       "name": "Notifications Services",
       "tags_title": "SMS",
       "description": "",
@@ -2743,7 +3305,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "SMS",
       "mapping": {
         "owner": "",
         "module": "",
@@ -2751,16 +3312,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3074|POST|/api/v1/sms/send"
     },
     {
       "key": "3074|POST|/api/v1/email/send",
       "port": 3074,
       "method": "POST",
       "full_path": "/api/v1/email/send",
-      "gateway_url": null,
       "operation_id": "sendEmail",
+      "gateway_url": null,
       "name": "Notifications Services",
       "tags_title": "Email",
       "description": "",
@@ -2769,7 +3336,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "Email",
       "mapping": {
         "owner": "",
         "module": "",
@@ -2777,16 +3343,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3074|POST|/api/v1/email/send"
     },
     {
       "key": "3076|GET|/api/v1/fees",
       "port": 3076,
       "method": "GET",
       "full_path": "/api/v1/fees",
-      "gateway_url": null,
       "operation_id": "getTransactionFees",
+      "gateway_url": null,
       "name": "Transaction Fees",
       "tags_title": "Transaction Fees",
       "description": "",
@@ -2795,7 +3367,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "Transaction Fees",
       "mapping": {
         "owner": "",
         "module": "",
@@ -2803,16 +3374,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3076|GET|/api/v1/fees"
     },
     {
       "key": "3078|POST|/api/v1/",
       "port": 3078,
       "method": "POST",
       "full_path": "/api/v1/",
-      "gateway_url": null,
       "operation_id": "updateSettings",
+      "gateway_url": null,
       "name": "Settings API",
       "tags_title": "DXP Settings",
       "description": "",
@@ -2821,7 +3398,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "DXP Settings",
       "mapping": {
         "owner": "",
         "module": "",
@@ -2829,16 +3405,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3078|POST|/api/v1/"
     },
     {
       "key": "3078|GET|/api/v1/list",
       "port": 3078,
       "method": "GET",
       "full_path": "/api/v1/list",
-      "gateway_url": null,
       "operation_id": "listSettings",
+      "gateway_url": null,
       "name": "Settings API",
       "tags_title": "DXP Settings",
       "description": "",
@@ -2847,7 +3429,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "DXP Settings",
       "mapping": {
         "owner": "",
         "module": "",
@@ -2855,16 +3436,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3078|GET|/api/v1/list"
     },
     {
       "key": "3082|POST|/treasury/v1/transfer",
       "port": 3082,
       "method": "POST",
       "full_path": "/treasury/v1/transfer",
-      "gateway_url": null,
       "operation_id": "processFundTransfer",
+      "gateway_url": null,
       "name": "Guava Fund Transfer API",
       "tags_title": "Guava Fund Transfers",
       "description": "",
@@ -2873,7 +3460,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "Guava Fund Transfers",
       "mapping": {
         "owner": "",
         "module": "",
@@ -2881,16 +3467,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3082|POST|/treasury/v1/transfer"
     },
     {
       "key": "3083|POST|/ewa/v1/availment",
       "port": 3083,
       "method": "POST",
       "full_path": "/ewa/v1/availment",
-      "gateway_url": null,
       "operation_id": "processEwaAvailment",
+      "gateway_url": null,
       "name": "EWA API",
       "tags_title": "Inquiry",
       "description": "",
@@ -2899,7 +3491,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "Inquiry",
       "mapping": {
         "owner": "",
         "module": "",
@@ -2907,16 +3498,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3083|POST|/ewa/v1/availment"
     },
     {
       "key": "3083|POST|/ewa/v1/account/details",
       "port": 3083,
       "method": "POST",
       "full_path": "/ewa/v1/account/details",
-      "gateway_url": null,
       "operation_id": "inquireAccountDetails",
+      "gateway_url": null,
       "name": "EWA API",
       "tags_title": "Inquiry",
       "description": "",
@@ -2925,7 +3522,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "Inquiry",
       "mapping": {
         "owner": "",
         "module": "",
@@ -2933,16 +3529,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3083|POST|/ewa/v1/account/details"
     },
     {
       "key": "3084|POST|/api/v1/otp/validate",
       "port": 3084,
       "method": "POST",
       "full_path": "/api/v1/otp/validate",
-      "gateway_url": null,
       "operation_id": "validateOTPSMS",
+      "gateway_url": null,
       "name": "One Time Pin",
       "tags_title": "OTP",
       "description": "",
@@ -2951,7 +3553,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "OTP",
       "mapping": {
         "owner": "",
         "module": "",
@@ -2959,16 +3560,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3084|POST|/api/v1/otp/validate"
     },
     {
       "key": "3084|POST|/api/v1/otp/validate/infobip",
       "port": 3084,
       "method": "POST",
       "full_path": "/api/v1/otp/validate/infobip",
-      "gateway_url": null,
       "operation_id": "validateOTPSMSInfobip",
+      "gateway_url": null,
       "name": "One Time Pin",
       "tags_title": "OTP",
       "description": "",
@@ -2977,7 +3584,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "OTP",
       "mapping": {
         "owner": "",
         "module": "",
@@ -2985,16 +3591,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3084|POST|/api/v1/otp/validate/infobip"
     },
     {
       "key": "3084|POST|/api/v1/otp/send",
       "port": 3084,
       "method": "POST",
       "full_path": "/api/v1/otp/send",
-      "gateway_url": null,
       "operation_id": "sendOTPSMS",
+      "gateway_url": null,
       "name": "One Time Pin",
       "tags_title": "OTP",
       "description": "",
@@ -3003,7 +3615,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "OTP",
       "mapping": {
         "owner": "",
         "module": "",
@@ -3011,16 +3622,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3084|POST|/api/v1/otp/send"
     },
     {
       "key": "3084|POST|/api/v1/otp/send/infobip",
       "port": 3084,
       "method": "POST",
       "full_path": "/api/v1/otp/send/infobip",
-      "gateway_url": null,
       "operation_id": "sendOTP",
+      "gateway_url": null,
       "name": "One Time Pin",
       "tags_title": "OTP",
       "description": "",
@@ -3029,7 +3646,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "OTP",
       "mapping": {
         "owner": "",
         "module": "",
@@ -3037,16 +3653,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3084|POST|/api/v1/otp/send/infobip"
     },
     {
       "key": "3085|POST|/rsa/v1/decryption",
       "port": 3085,
       "method": "POST",
       "full_path": "/rsa/v1/decryption",
-      "gateway_url": null,
       "operation_id": "decryption",
+      "gateway_url": null,
       "name": "RSA Services",
       "tags_title": "RSA Services",
       "description": "",
@@ -3055,7 +3677,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "RSA Services",
       "mapping": {
         "owner": "",
         "module": "",
@@ -3063,16 +3684,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3085|POST|/rsa/v1/decryption"
     },
     {
       "key": "3085|GET|/rsa/v1/keys",
       "port": 3085,
       "method": "GET",
       "full_path": "/rsa/v1/keys",
-      "gateway_url": null,
       "operation_id": "keys",
+      "gateway_url": null,
       "name": "RSA Services",
       "tags_title": "RSA Services",
       "description": "",
@@ -3081,7 +3708,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "RSA Services",
       "mapping": {
         "owner": "",
         "module": "",
@@ -3089,16 +3715,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3085|GET|/rsa/v1/keys"
     },
     {
       "key": "3085|GET|/rsa/v1/generate",
       "port": 3085,
       "method": "GET",
       "full_path": "/rsa/v1/generate",
-      "gateway_url": null,
       "operation_id": "generate",
+      "gateway_url": null,
       "name": "RSA Services",
       "tags_title": "RSA Services",
       "description": "",
@@ -3107,7 +3739,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "RSA Services",
       "mapping": {
         "owner": "",
         "module": "",
@@ -3115,16 +3746,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3085|GET|/rsa/v1/generate"
     },
     {
       "key": "3086|PUT|/api/v1/updateGoalPlan",
       "port": 3086,
       "method": "PUT",
       "full_path": "/api/v1/updateGoalPlan",
-      "gateway_url": null,
       "operation_id": "updateGoalPlan",
+      "gateway_url": null,
       "name": "EasySaveGoal",
       "tags_title": "EasySaveGoal",
       "description": "",
@@ -3133,7 +3770,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "EasySaveGoal",
       "mapping": {
         "owner": "",
         "module": "",
@@ -3141,16 +3777,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3086|PUT|/api/v1/updateGoalPlan"
     },
     {
       "key": "3086|POST|/api/v1/saveGoalPlan",
       "port": 3086,
       "method": "POST",
       "full_path": "/api/v1/saveGoalPlan",
-      "gateway_url": null,
       "operation_id": "addGoalPlan",
+      "gateway_url": null,
       "name": "EasySaveGoal",
       "tags_title": "EasySaveGoal",
       "description": "",
@@ -3159,7 +3801,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "EasySaveGoal",
       "mapping": {
         "owner": "",
         "module": "",
@@ -3167,16 +3808,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3086|POST|/api/v1/saveGoalPlan"
     },
     {
       "key": "3086|POST|/api/v1/getGoalPlan",
       "port": 3086,
       "method": "POST",
       "full_path": "/api/v1/getGoalPlan",
-      "gateway_url": null,
       "operation_id": "getGoalPlan",
+      "gateway_url": null,
       "name": "EasySaveGoal",
       "tags_title": "EasySaveGoal",
       "description": "",
@@ -3185,7 +3832,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "EasySaveGoal",
       "mapping": {
         "owner": "",
         "module": "",
@@ -3193,16 +3839,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3086|POST|/api/v1/getGoalPlan"
     },
     {
       "key": "3086|POST|/api/v1/deleteGoalPlan",
       "port": 3086,
       "method": "POST",
       "full_path": "/api/v1/deleteGoalPlan",
-      "gateway_url": null,
       "operation_id": "deleteGoalPlan",
+      "gateway_url": null,
       "name": "EasySaveGoal",
       "tags_title": "EasySaveGoal",
       "description": "",
@@ -3211,7 +3863,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "EasySaveGoal",
       "mapping": {
         "owner": "",
         "module": "",
@@ -3219,16 +3870,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3086|POST|/api/v1/deleteGoalPlan"
     },
     {
       "key": "3089|POST|/api/v1/transactions",
       "port": 3089,
       "method": "POST",
       "full_path": "/api/v1/transactions",
-      "gateway_url": null,
       "operation_id": "depositAccountViewTransactionHistory",
+      "gateway_url": null,
       "name": "Deposit Account",
       "tags_title": "Accounts",
       "description": "",
@@ -3237,7 +3894,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "Accounts",
       "mapping": {
         "owner": "",
         "module": "",
@@ -3245,16 +3901,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3089|POST|/api/v1/transactions"
     },
     {
       "key": "3089|POST|/api/v1/debit/validate",
       "port": 3089,
       "method": "POST",
       "full_path": "/api/v1/debit/validate",
-      "gateway_url": null,
       "operation_id": "validateCardPIN",
+      "gateway_url": null,
       "name": "Deposit Account",
       "tags_title": "Accounts",
       "description": "",
@@ -3263,7 +3925,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "Accounts",
       "mapping": {
         "owner": "",
         "module": "",
@@ -3271,16 +3932,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3089|POST|/api/v1/debit/validate"
     },
     {
       "key": "3089|POST|/api/v1/casa/accounts/validate",
       "port": 3089,
       "method": "POST",
       "full_path": "/api/v1/casa/accounts/validate",
-      "gateway_url": null,
       "operation_id": "casaAccountValidation",
+      "gateway_url": null,
       "name": "Deposit Account",
       "tags_title": "Accounts",
       "description": "",
@@ -3289,7 +3956,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "Accounts",
       "mapping": {
         "owner": "",
         "module": "",
@@ -3297,16 +3963,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3089|POST|/api/v1/casa/accounts/validate"
     },
     {
       "key": "3089|POST|/api/v1/accounts/status",
       "port": 3089,
       "method": "POST",
       "full_path": "/api/v1/accounts/status",
-      "gateway_url": null,
       "operation_id": "inquireAccountStatus",
+      "gateway_url": null,
       "name": "Deposit Account",
       "tags_title": "Accounts",
       "description": "",
@@ -3315,7 +3987,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "Accounts",
       "mapping": {
         "owner": "",
         "module": "",
@@ -3323,16 +3994,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3089|POST|/api/v1/accounts/status"
     },
     {
       "key": "3089|POST|/api/v1/accounts/deposits",
       "port": 3089,
       "method": "POST",
       "full_path": "/api/v1/accounts/deposits",
-      "gateway_url": null,
       "operation_id": "inquireDepositAccount",
+      "gateway_url": null,
       "name": "Deposit Account",
       "tags_title": "Accounts",
       "description": "",
@@ -3341,7 +4018,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "Accounts",
       "mapping": {
         "owner": "",
         "module": "",
@@ -3349,16 +4025,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3089|POST|/api/v1/accounts/deposits"
     },
     {
       "key": "3089|GET|/api/v1/{accountNumber}",
       "port": 3089,
       "method": "GET",
       "full_path": "/api/v1/{accountNumber}",
-      "gateway_url": null,
       "operation_id": "customerInquiry",
+      "gateway_url": null,
       "name": "Deposit Account",
       "tags_title": "Accounts",
       "description": "",
@@ -3367,7 +4049,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "Accounts",
       "mapping": {
         "owner": "",
         "module": "",
@@ -3375,16 +4056,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3089|GET|/api/v1/{accountNumber}"
     },
     {
       "key": "3091|POST|/api/v1/funds/validate",
       "port": 3091,
       "method": "POST",
       "full_path": "/api/v1/funds/validate",
-      "gateway_url": null,
       "operation_id": "validate",
+      "gateway_url": null,
       "name": "Fund Transfers (EastWest)",
       "tags_title": "Fund Transfers",
       "description": "",
@@ -3393,7 +4080,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "Fund Transfers",
       "mapping": {
         "owner": "",
         "module": "",
@@ -3401,16 +4087,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3091|POST|/api/v1/funds/validate"
     },
     {
       "key": "3091|POST|/api/v1/funds/transfers",
       "port": 3091,
       "method": "POST",
       "full_path": "/api/v1/funds/transfers",
-      "gateway_url": null,
       "operation_id": "transfers",
+      "gateway_url": null,
       "name": "Fund Transfers (EastWest)",
       "tags_title": "Fund Transfers",
       "description": "",
@@ -3419,7 +4111,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "Fund Transfers",
       "mapping": {
         "owner": "",
         "module": "",
@@ -3427,16 +4118,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3091|POST|/api/v1/funds/transfers"
     },
     {
       "key": "3091|POST|/api/v1/funds/transfers/reversal",
       "port": 3091,
       "method": "POST",
       "full_path": "/api/v1/funds/transfers/reversal",
-      "gateway_url": null,
       "operation_id": "reversal",
+      "gateway_url": null,
       "name": "Fund Transfers (EastWest)",
       "tags_title": "Fund Transfers",
       "description": "",
@@ -3445,7 +4142,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "Fund Transfers",
       "mapping": {
         "owner": "",
         "module": "",
@@ -3453,16 +4149,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3091|POST|/api/v1/funds/transfers/reversal"
     },
     {
       "key": "3091|POST|/api/v1/funds/transfers-async",
       "port": 3091,
       "method": "POST",
       "full_path": "/api/v1/funds/transfers-async",
-      "gateway_url": null,
       "operation_id": "transfersAsync",
+      "gateway_url": null,
       "name": "Fund Transfers (EastWest)",
       "tags_title": "Fund Transfers",
       "description": "",
@@ -3471,7 +4173,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "Fund Transfers",
       "mapping": {
         "owner": "",
         "module": "",
@@ -3479,16 +4180,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3091|POST|/api/v1/funds/transfers-async"
     },
     {
       "key": "3092|POST|/everify/v1",
       "port": 3092,
       "method": "POST",
       "full_path": "/everify/v1",
-      "gateway_url": null,
       "operation_id": "verify",
+      "gateway_url": null,
       "name": "PhilSys",
       "tags_title": "EVerify",
       "description": "",
@@ -3497,7 +4204,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "EVerify",
       "mapping": {
         "owner": "",
         "module": "",
@@ -3505,16 +4211,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3092|POST|/everify/v1"
     },
     {
       "key": "3092|POST|/everify/v1/qr",
       "port": 3092,
       "method": "POST",
       "full_path": "/everify/v1/qr",
-      "gateway_url": null,
       "operation_id": "queryverify",
+      "gateway_url": null,
       "name": "PhilSys",
       "tags_title": "EVerify",
       "description": "",
@@ -3523,7 +4235,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "EVerify",
       "mapping": {
         "owner": "",
         "module": "",
@@ -3531,16 +4242,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3092|POST|/everify/v1/qr"
     },
     {
       "key": "3092|POST|/everify/v1/qr/check",
       "port": 3092,
       "method": "POST",
       "full_path": "/everify/v1/qr/check",
-      "gateway_url": null,
       "operation_id": "querycheck",
+      "gateway_url": null,
       "name": "PhilSys",
       "tags_title": "EVerify",
       "description": "",
@@ -3549,7 +4266,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "EVerify",
       "mapping": {
         "owner": "",
         "module": "",
@@ -3557,16 +4273,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3092|POST|/everify/v1/qr/check"
     },
     {
       "key": "3092|POST|/everify/v1/auth",
       "port": 3092,
       "method": "POST",
       "full_path": "/everify/v1/auth",
-      "gateway_url": null,
       "operation_id": "authentication",
+      "gateway_url": null,
       "name": "PhilSys",
       "tags_title": "EVerify",
       "description": "",
@@ -3575,7 +4297,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "EVerify",
       "mapping": {
         "owner": "",
         "module": "",
@@ -3583,16 +4304,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3092|POST|/everify/v1/auth"
     },
     {
       "key": "3094|POST|/api/v1/upload",
       "port": 3094,
       "method": "POST",
       "full_path": "/api/v1/upload",
-      "gateway_url": null,
       "operation_id": "uploadImage",
+      "gateway_url": null,
       "name": "EKYCAPI",
       "tags_title": "blob-storage-controller",
       "description": "",
@@ -3601,7 +4328,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "blob-storage-controller",
       "mapping": {
         "owner": "",
         "module": "",
@@ -3609,16 +4335,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3094|POST|/api/v1/upload"
     },
     {
       "key": "3094|POST|/api/v1/upload-images",
       "port": 3094,
       "method": "POST",
       "full_path": "/api/v1/upload-images",
-      "gateway_url": null,
       "operation_id": "uploadJumioImages",
+      "gateway_url": null,
       "name": "EKYCAPI",
       "tags_title": "ekyc-controller",
       "description": "",
@@ -3627,7 +4359,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "ekyc-controller",
       "mapping": {
         "owner": "",
         "module": "",
@@ -3635,16 +4366,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3094|POST|/api/v1/upload-images"
     },
     {
       "key": "3094|POST|/api/v1/get-images",
       "port": 3094,
       "method": "POST",
       "full_path": "/api/v1/get-images",
-      "gateway_url": null,
       "operation_id": "workflowImages",
+      "gateway_url": null,
       "name": "EKYCAPI",
       "tags_title": "ekyc-controller",
       "description": "",
@@ -3653,7 +4390,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "ekyc-controller",
       "mapping": {
         "owner": "",
         "module": "",
@@ -3661,16 +4397,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3094|POST|/api/v1/get-images"
     },
     {
       "key": "3095|POST|/api/v1/sms/send",
       "port": 3095,
       "method": "POST",
       "full_path": "/api/v1/sms/send",
-      "gateway_url": null,
       "operation_id": "sendSMS",
+      "gateway_url": null,
       "name": "SMS Services",
       "tags_title": "SMS",
       "description": "",
@@ -3679,7 +4421,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "SMS",
       "mapping": {
         "owner": "",
         "module": "",
@@ -3687,16 +4428,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3095|POST|/api/v1/sms/send"
     },
     {
       "key": "3095|POST|/api/v1/sms/send/status",
       "port": 3095,
       "method": "POST",
       "full_path": "/api/v1/sms/send/status",
-      "gateway_url": null,
       "operation_id": "inquireStatus",
+      "gateway_url": null,
       "name": "SMS Services",
       "tags_title": "SMS",
       "description": "",
@@ -3705,7 +4452,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "SMS",
       "mapping": {
         "owner": "",
         "module": "",
@@ -3713,16 +4459,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3095|POST|/api/v1/sms/send/status"
     },
     {
       "key": "3096|POST|/api/v1/email/send",
       "port": 3096,
       "method": "POST",
       "full_path": "/api/v1/email/send",
-      "gateway_url": null,
       "operation_id": "sendSMS",
+      "gateway_url": null,
       "name": "Notifications Services",
       "tags_title": "Email",
       "description": "",
@@ -3731,7 +4483,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "Email",
       "mapping": {
         "owner": "",
         "module": "",
@@ -3739,16 +4490,22 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3096|POST|/api/v1/email/send"
     },
     {
       "key": "3096|POST|/api/v1/email/send-with-attachments",
       "port": 3096,
       "method": "POST",
       "full_path": "/api/v1/email/send-with-attachments",
-      "gateway_url": null,
       "operation_id": "sendSMSWithAttachments",
+      "gateway_url": null,
       "name": "Notifications Services",
       "tags_title": "Email",
       "description": "",
@@ -3757,7 +4514,6 @@
       "cloud_onprem": "",
       "type": "",
       "environment": "",
-      "tags": "Email",
       "mapping": {
         "owner": "",
         "module": "",
@@ -3765,8 +4521,14 @@
         "status": "unmapped",
         "notes": ""
       },
-      "matched_from_prev": false,
-      "prev_key": null
+      "status": "active",
+      "first_seen": "2025-10-29T13:29:33.845431",
+      "last_seen": "2025-10-29T13:29:33.845431",
+      "missing_count": 0,
+      "deprecated_at": null,
+      "removed_at": null,
+      "matched_from_prev": true,
+      "prev_key": "3096|POST|/api/v1/email/send-with-attachments"
     }
   ]
 }

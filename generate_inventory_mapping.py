@@ -153,9 +153,20 @@ def build_prev_map(prev_data: Dict[str, Any]) -> tuple[Dict[str, Dict[str, Any]]
 
 
 def merge(prev_map: Dict[str, Dict[str, Any]], new_endpoints: Dict[str, Any], prev_source: Optional[str] = None,
-          new_source: Optional[str] = None, url_bindings: Optional[Dict[str, Dict[str, Any]]] = None) -> Dict[str, Any]:
+        new_source: Optional[str] = None, url_bindings: Optional[Dict[str, Dict[str, Any]]] = None,
+        lifecycle_config: Optional[Dict[str, Any]] = None) -> Dict[str, Any]:
     print("\nDebug: Starting merge process...")  # Debug output
     mappings: List[Dict[str, Any]] = []
+    now = datetime.utcnow()
+    now_str = now.isoformat()
+
+    # lifecycle defaults
+    lc = lifecycle_config or {}
+    deprecation_threshold = int(lc.get("deprecation_threshold_runs", 3))
+    removal_days = int(lc.get("removal_threshold_days", 90))
+    auto_archive = bool(lc.get("auto_archive", False))
+
+    seen_keys = set()
 
     for ep in new_endpoints.get("endpoints", []):
         key = gen_key_from_endpoint(ep)
@@ -186,6 +197,13 @@ def merge(prev_map: Dict[str, Dict[str, Any]], new_endpoints: Dict[str, Any], pr
             })
             # If mapping status is missing, set default
             entry.setdefault("mapping", {"owner": "", "module": "", "internal_id": "", "status": "unmapped", "notes": ""})
+            # lifecycle: reset missing counters for seen endpoints
+            entry["first_seen"] = entry.get("first_seen") or entry.get("generated_at") or now_str
+            entry["last_seen"] = now_str
+            entry["missing_count"] = 0
+            entry["status"] = "active"
+            # mark as seen
+            seen_keys.add(key)
         else:
             # Get previously mapped fields if available using port + URL as composite key
             upstream_url = ep.get("full_path") or ep.get("path")
@@ -250,8 +268,49 @@ def merge(prev_map: Dict[str, Dict[str, Any]], new_endpoints: Dict[str, Any], pr
                     "mapping": mapped_fields.get("mapping", entry.get("mapping")),
                     "matched_from_prev": True,
                 })
+            # lifecycle: set first_seen/last_seen/status
+            entry["first_seen"] = mapped_fields.get("first_seen") or entry.get("first_seen") or now_str
+            entry["last_seen"] = now_str
+            entry["missing_count"] = 0
+            entry["status"] = "active"
+            # mark as seen
+            seen_keys.add(key)
 
         mappings.append(entry)
+
+    # After processing all current endpoints, handle previously-known endpoints that were NOT seen this run
+    for pm_key, pm in list(prev_map.items()):
+        # skip op:: indexes
+        if isinstance(pm_key, str) and pm_key.startswith("op::"):
+            continue
+        if pm_key in seen_keys:
+            continue
+
+        # create a copy and increment missing_count
+        prev_entry = dict(pm)
+        prev_entry.setdefault("missing_count", 0)
+        prev_entry["missing_count"] = int(prev_entry.get("missing_count", 0)) + 1
+        prev_entry["last_seen"] = prev_entry.get("last_seen") or prev_entry.get("generated_at")
+        # set status depending on missing_count
+        if prev_entry["missing_count"] >= deprecation_threshold:
+            prev_entry["status"] = "deprecated"
+            if not prev_entry.get("deprecated_at"):
+                prev_entry["deprecated_at"] = now_str
+            # Optionally mark removed if deprecated long enough
+            if prev_entry.get("deprecated_at"):
+                try:
+                    dep_time = datetime.fromisoformat(prev_entry.get("deprecated_at"))
+                    age_days = (now - dep_time).days
+                    if age_days >= removal_days:
+                        prev_entry["status"] = "removed"
+                        prev_entry["removed_at"] = now_str
+                except Exception:
+                    # ignore parsing errors
+                    pass
+        else:
+            prev_entry["status"] = "missing"
+
+        mappings.append(prev_entry)
 
     output = {
         "generated_at": datetime.utcnow().isoformat(),
@@ -285,6 +344,13 @@ def mapping_to_dataframe(mapping_json: Dict[str, Any]) -> pd.DataFrame:
             "Tags": m.get("tags", m.get("tags_title")),
             # internal fields kept for round-trip (not shown in public view but preserved in full JSON)
             "operation_id": m.get("operation_id"),
+            # lifecycle fields
+            "Status": m.get("status", ""),
+            "First Seen": m.get("first_seen", ""),
+            "Last Seen": m.get("last_seen", ""),
+            "Missing Count": m.get("missing_count", 0),
+            "Deprecated At": m.get("deprecated_at", ""),
+            "Removed At": m.get("removed_at", ""),
         }
         rows.append(row)
     return pd.DataFrame(rows)
@@ -363,6 +429,13 @@ def dataframe_to_mapping(df: pd.DataFrame) -> Dict[str, Any]:
                 "status": r.get("mapping_status", "unmapped"),
                 "notes": r.get("Description", r.get("mapping_notes", "")),
             },
+            # lifecycle fields imported from Excel when present
+            "status": r.get("Status") or r.get("status"),
+            "first_seen": r.get("First Seen") or r.get("first_seen"),
+            "last_seen": r.get("Last Seen") or r.get("last_seen"),
+            "missing_count": int(r.get("Missing Count") or r.get("missing_count") or 0),
+            "deprecated_at": r.get("Deprecated At") or r.get("deprecated_at"),
+            "removed_at": r.get("Removed At") or r.get("removed_at"),
             "matched_from_prev": bool(r.get("matched_from_prev")),
             "prev_key": r.get("prev_key"),
         }
@@ -408,7 +481,16 @@ def main() -> None:
         prev_map, url_bindings = build_prev_map(prev_data)
         prev_source = args.prev_json
 
-    merged = merge(prev_map, new_data, prev_source=prev_source, new_source=args.new_json, url_bindings=url_bindings)
+    # Load lifecycle config from config.yaml (optional)
+    lifecycle_cfg: Dict[str, Any] = {}
+    try:
+        with open("config.yaml", "r", encoding="utf-8") as f:
+            cfg = yaml.safe_load(f) or {}
+            lifecycle_cfg = cfg.get("lifecycle", {}) or {}
+    except Exception:
+        lifecycle_cfg = {}
+
+    merged = merge(prev_map, new_data, prev_source=prev_source, new_source=args.new_json, url_bindings=url_bindings, lifecycle_config=lifecycle_cfg)
     write_json(args.out_json, merged)
     print(f"Wrote mapping JSON -> {args.out_json} (total mappings: {merged.get('total_mappings')})")
 
