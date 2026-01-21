@@ -1,0 +1,22 @@
+{
+  "generated_at": "2025-11-19T10:45:45.025431",
+  "total_endpoints": 2,
+  "endpoints": [
+    {
+      "name": "Core Loan API",
+      "port": 7044,
+      "tags_title": "CoreLoan",
+      "method": "POST",
+      "full_path": "/system/core/v1/loans",
+      "operation_id": "coreCreateLoan"
+    },
+    {
+      "name": "Core Loan API",
+      "port": 7044,
+      "tags_title": "CoreLoan",
+      "method": "GET",
+      "full_path": "/system/core/v1/loans/{loanId}",
+      "operation_id": "coreLoanInquiry"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "generated_at": "2025-11-20T10:38:21.003581",
+  "total_endpoints": 6,
+  "endpoints": [
+    {
+      "name": "Customers API",
+      "port": 7036,
+      "tags_title": "Customers Controller",
+      "method": "POST",
+      "full_path": "/customers/v1/getCustInfo",
+      "operation_id": "getCustInfo"
+    },
+    {
+      "name": "Deposit Account",
+      "port": 7037,
+      "tags_title": "Accounts",
+      "method": "GET",
+      "full_path": "/api/v1/{accountNumber}",
+      "operation_id": "customerInquiry"
+    },
+    {
+      "name": "Core Loan API",
+      "port": 7044,
+      "tags_title": "CoreLoan",
+      "method": "POST",
+      "full_path": "/system/core/v1/loans",
+      "operation_id": "coreCreateLoan"
+    },
+    {
+      "name": "Core Loan API",
+      "port": 7044,
+      "tags_title": "CoreLoan",
+      "method": "GET",
+      "full_path": "/system/core/v1/loans/{loanId}",
+      "operation_id": "coreLoanInquiry"
+    },
+    {
+      "name": "Core Loan API",
+      "port": 7044,
+      "tags_title": "CoreLoan",
+      "method": "GET",
+      "full_path": "/system/core/v1/loans/{loanId}/payment-schedules",
+      "operation_id": "coreLoanPaymentSchedules"
+    },
+    {
+      "name": "Core Loan API",
+      "port": 7044,
+      "tags_title": "CoreLoan",
+      "method": "GET",
+      "full_path": "/system/core/v1/loans/{loanId}/outstanding-balance",
+      "operation_id": "coreLoanOutstandingBalance"
+    }
+  ]
+}

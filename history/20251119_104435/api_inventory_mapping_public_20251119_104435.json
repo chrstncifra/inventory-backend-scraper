@@ -1,0 +1,68 @@
+{
+  "generated_at": "2025-11-19T02:45:46.037991",
+  "source_prev_file": "api_inventory_mapping_from_excel.json",
+  "source_new_file": "api_endpoints_20251119_104545.json",
+  "total_endpoints": 4,
+  "endpoints": [
+    {
+      "gateway_name": "Core Loan API",
+      "gateway_url": null,
+      "upstream_url": "/system/core/v1/loans",
+      "method": "POST",
+      "port": 7044,
+      "description": "askdhaksda",
+      "api_documentation": "asdasdkjsa",
+      "api_yamls": "",
+      "owner": "",
+      "cloud_onprem": "",
+      "type": "",
+      "environment": "",
+      "tags": "CoreLoan"
+    },
+    {
+      "gateway_name": "Core Loan API",
+      "gateway_url": null,
+      "upstream_url": "/system/core/v1/loans/{loanId}",
+      "method": "GET",
+      "port": 7044,
+      "description": "",
+      "api_documentation": "",
+      "api_yamls": "",
+      "owner": "",
+      "cloud_onprem": "",
+      "type": "",
+      "environment": "",
+      "tags": "CoreLoan"
+    },
+    {
+      "gateway_name": "Core Loan API",
+      "gateway_url": null,
+      "upstream_url": "/system/core/v1/loans/{loanId}/payment-schedules",
+      "method": "GET",
+      "port": 7044,
+      "description": "",
+      "api_documentation": "",
+      "api_yamls": "",
+      "owner": "",
+      "cloud_onprem": "",
+      "type": "",
+      "environment": "",
+      "tags": "CoreLoan"
+    },
+    {
+      "gateway_name": "Core Loan API",
+      "gateway_url": null,
+      "upstream_url": "/system/core/v1/loans/{loanId}/outstanding-balance",
+      "method": "GET",
+      "port": 7044,
+      "description": "",
+      "api_documentation": "",
+      "api_yamls": "",
+      "owner": "",
+      "cloud_onprem": "",
+      "type": "",
+      "environment": "",
+      "tags": "CoreLoan"
+    }
+  ]
+}

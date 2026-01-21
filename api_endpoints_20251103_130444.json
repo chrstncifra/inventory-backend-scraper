@@ -1,0 +1,166 @@
+{
+  "generated_at": "2025-11-03T13:04:44.869532",
+  "total_endpoints": 20,
+  "endpoints": [
+    {
+      "name": "Customers",
+      "port": 3026,
+      "tags_title": "Customers",
+      "method": "POST",
+      "full_path": "/api/v1/validate",
+      "operation_id": "validateT24UserId"
+    },
+    {
+      "name": "Customers",
+      "port": 3026,
+      "tags_title": "Customers",
+      "method": "POST",
+      "full_path": "/api/v1/user/details",
+      "operation_id": "userDetails"
+    },
+    {
+      "name": "Customers",
+      "port": 3026,
+      "tags_title": "Customers",
+      "method": "POST",
+      "full_path": "/api/v1/details",
+      "operation_id": "customerDetails"
+    },
+    {
+      "name": "Customers",
+      "port": 3026,
+      "tags_title": "Customers",
+      "method": "POST",
+      "full_path": "/api/v1/createT24User",
+      "operation_id": "createT24User"
+    },
+    {
+      "name": "Customers",
+      "port": 3026,
+      "tags_title": "Customers",
+      "method": "POST",
+      "full_path": "/api/v1/createT24Customer",
+      "operation_id": "createT24Customer"
+    },
+    {
+      "name": "Customers",
+      "port": 3026,
+      "tags_title": "Customers",
+      "method": "POST",
+      "full_path": "/api/v1/cooling-off/inquiry",
+      "operation_id": "coolOff"
+    },
+    {
+      "name": "Customers",
+      "port": 3026,
+      "tags_title": "Customers",
+      "method": "POST",
+      "full_path": "/api/v1/contact/details",
+      "operation_id": "contactDetails"
+    },
+    {
+      "name": "Bills Pay Service",
+      "port": 3027,
+      "tags_title": "Bills Payment",
+      "method": "GET",
+      "full_path": "/api/v1/",
+      "operation_id": "enrolledBillerList"
+    },
+    {
+      "name": "Bills Pay Service",
+      "port": 3027,
+      "tags_title": "Bills Payment",
+      "method": "PUT",
+      "full_path": "/api/v1/",
+      "operation_id": "updateEnrolledBiller"
+    },
+    {
+      "name": "Bills Pay Service",
+      "port": 3027,
+      "tags_title": "Bills Payment",
+      "method": "POST",
+      "full_path": "/api/v1/",
+      "operation_id": "enrollBiller"
+    },
+    {
+      "name": "Bills Pay Service",
+      "port": 3027,
+      "tags_title": "Bills Payment",
+      "method": "POST",
+      "full_path": "/api/v1/validate",
+      "operation_id": "validateBiller"
+    },
+    {
+      "name": "Bills Pay Service",
+      "port": 3027,
+      "tags_title": "Bills Payment",
+      "method": "POST",
+      "full_path": "/api/v1/validate/bills",
+      "operation_id": "validatePayBills"
+    },
+    {
+      "name": "Bills Pay Service",
+      "port": 3027,
+      "tags_title": "Bills Payment",
+      "method": "POST",
+      "full_path": "/api/v1/pay/bills",
+      "operation_id": "transactPayBills"
+    },
+    {
+      "name": "Bills Pay Service",
+      "port": 3027,
+      "tags_title": "Bills Payment",
+      "method": "POST",
+      "full_path": "/api/v1/fee",
+      "operation_id": "billerServiceFee"
+    },
+    {
+      "name": "Bills Pay Service",
+      "port": 3027,
+      "tags_title": "Bills Payment",
+      "method": "POST",
+      "full_path": "/api/v1/enrolled/biller/info",
+      "operation_id": "enrolledBillerInfo"
+    },
+    {
+      "name": "Bills Pay Service",
+      "port": 3027,
+      "tags_title": "Bills Payment",
+      "method": "POST",
+      "full_path": "/api/v1/delete",
+      "operation_id": "deleteEnrolledBillerInfo"
+    },
+    {
+      "name": "Bills Pay Service",
+      "port": 3027,
+      "tags_title": "Bills Payment",
+      "method": "GET",
+      "full_path": "/api/v1/structures",
+      "operation_id": "billerStructure"
+    },
+    {
+      "name": "Bills Pay Service",
+      "port": 3027,
+      "tags_title": "Bills Payment",
+      "method": "GET",
+      "full_path": "/api/v1/lists",
+      "operation_id": "billerlist"
+    },
+    {
+      "name": "Bills Pay Service",
+      "port": 3027,
+      "tags_title": "Bills Payment",
+      "method": "GET",
+      "full_path": "/api/v1/categories",
+      "operation_id": "categoryList"
+    },
+    {
+      "name": "Bills Pay Service",
+      "port": 3027,
+      "tags_title": "Bills Payment",
+      "method": "GET",
+      "full_path": "/api/v1/{customerId}",
+      "operation_id": "enrolledBillerList_1"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+============================================================
+API CONNECTION SUMMARY REPORT
+============================================================
+Generated at: 2025-11-04 15:07:42
+Total ports configured: 3
+Successful connections: 0
+Failed connections: 3
+============================================================
+
+❌ FAILED CONNECTIONS:
+----------------------------------------
+Port: 3026
+URL: http://172.16.87.8:3026/v3/api-docs
+Status: no_data
+Error: No data received after all retry attempts
+--------------------
+Port: 3027
+URL: http://172.16.87.8:3027/v3/api-docs
+Status: no_data
+Error: No data received after all retry attempts
+--------------------
+Port: 3045
+URL: http://172.16.87.8:3045/v3/api-docs
+Status: no_data
+Error: No data received after all retry attempts
+--------------------
+
+SUMMARY:
+--------------------
+Active APIs: 0 ports
+Deprecated/Inactive: 3 ports
+
+PORTS TO CHECK MANUALLY:
+  - Port 3026: No data received after all retry attempts
+  - Port 3027: No data received after all retry attempts
+  - Port 3045: No data received after all retry attempts

@@ -1,0 +1,68 @@
+{
+  "generated_at": "2025-11-12T04:19:29.918081",
+  "source_prev_file": "api_inventory_mapping_from_excel.json",
+  "source_new_file": "api_endpoints_20251112_121929.json",
+  "total_mappings": 2,
+  "mappings": [
+    {
+      "key": "7044|POST|/system/core/v1/loans",
+      "port": 7044,
+      "method": "POST",
+      "full_path": "/system/core/v1/loans",
+      "gateway_url": null,
+      "operation_id": "coreCreateLoan",
+      "name": "Core Loan API",
+      "tags_title": "CoreLoan",
+      "description": "",
+      "api_documentation": "",
+      "api_yamls": "",
+      "cloud_onprem": "",
+      "type": "",
+      "environment": "",
+      "tags": "CoreLoan",
+      "mapping": {
+        "owner": "",
+        "module": "",
+        "internal_id": "",
+        "status": "unmapped",
+        "notes": ""
+      },
+      "matched_from_prev": false,
+      "prev_key": null,
+      "first_seen": "2025-11-12T04:19:29.918081",
+      "last_seen": "2025-11-12T04:19:29.918081",
+      "missing_count": 0,
+      "status": "active"
+    },
+    {
+      "key": "7044|GET|/system/core/v1/loans/{loanId}",
+      "port": 7044,
+      "method": "GET",
+      "full_path": "/system/core/v1/loans/{loanId}",
+      "gateway_url": null,
+      "operation_id": "coreLoanInquiry",
+      "name": "Core Loan API",
+      "tags_title": "CoreLoan",
+      "description": "",
+      "api_documentation": "",
+      "api_yamls": "",
+      "cloud_onprem": "",
+      "type": "",
+      "environment": "",
+      "tags": "CoreLoan",
+      "mapping": {
+        "owner": "",
+        "module": "",
+        "internal_id": "",
+        "status": "unmapped",
+        "notes": ""
+      },
+      "matched_from_prev": false,
+      "prev_key": null,
+      "first_seen": "2025-11-12T04:19:29.918081",
+      "last_seen": "2025-11-12T04:19:29.918081",
+      "missing_count": 0,
+      "status": "active"
+    }
+  ]
+}

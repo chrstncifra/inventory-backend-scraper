@@ -182,21 +182,27 @@ def merge(prev_map: Dict[str, Dict[str, Any]], new_endpoints: Dict[str, Any], pr
             # Prefer copying mapping fields but refresh source details
             entry = dict(mapped)  # shallow copy
             # Update fields from current endpoint
+            # Merge basic runtime fields but do not overwrite user-provided mapping fields
             entry.update({
                 "key": key,
                 "port": ep.get("port"),
                 "method": (ep.get("method") or "").upper(),
                 "full_path": ep.get("full_path") or ep.get("path"),
-                # preserve gateway_url from previous mapping when available
-                "gateway_url": mapped.get("gateway_url") if mapped.get("gateway_url") else None,
-                "operation_id": operation_id,
-                "name": ep.get("name"),
-                "tags_title": ep.get("tags_title"),
+                # operation_id: prefer existing mapped value, otherwise use discovered
+                "operation_id": entry.get("operation_id") or operation_id,
                 "matched_from_prev": True,
                 "prev_key": mapped.get("key"),
             })
+            # If mapping lacks name/tags, fill from discovered endpoint (do not overwrite existing)
+            if not entry.get("name") and ep.get("name"):
+                entry["name"] = ep.get("name")
+            if not entry.get("tags_title") and ep.get("tags_title"):
+                entry["tags_title"] = ep.get("tags_title")
             # If mapping status is missing, set default
             entry.setdefault("mapping", {"owner": "", "module": "", "internal_id": "", "status": "unmapped", "notes": ""})
+            # Ensure gateway_url stays as user provided (do not set to None)
+            if mapped.get("gateway_url"):
+                entry["gateway_url"] = mapped.get("gateway_url")
             # lifecycle: reset missing counters for seen endpoints
             entry["first_seen"] = entry.get("first_seen") or entry.get("generated_at") or now_str
             entry["last_seen"] = now_str
