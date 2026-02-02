@@ -1,0 +1,107 @@
+============================================================
+API CONNECTION SUMMARY REPORT
+============================================================
+Generated at: 2026-02-02 19:23:28
+Total ports configured: 17
+Successful connections: 8
+Failed connections: 9
+============================================================
+
+✅ SUCCESSFUL CONNECTIONS:
+----------------------------------------
+Port: 4196
+URL: http://172.16.87.8:4196/v3/api-docs
+Endpoints found: 5
+--------------------
+Port: 4338
+URL: http://172.16.87.8:4338/v3/api-docs
+Endpoints found: 7
+--------------------
+Port: 4318
+URL: http://172.16.87.8:4318/v3/api-docs
+Endpoints found: 4
+--------------------
+Port: 4339
+URL: http://172.16.87.8:4339/v3/api-docs
+Endpoints found: 3
+--------------------
+Port: 4364
+URL: http://172.16.87.8:4364/v3/api-docs
+Endpoints found: 16
+--------------------
+Port: 4385
+URL: http://172.16.87.8:4385/v3/api-docs
+Endpoints found: 4
+--------------------
+Port: 4399
+URL: http://172.16.87.8:4399/v3/api-docs
+Endpoints found: 10
+--------------------
+Port: 4438
+URL: http://172.16.87.8:4438/v3/api-docs
+Endpoints found: 9
+--------------------
+
+❌ FAILED CONNECTIONS:
+----------------------------------------
+Port: 4365
+URL: http://172.16.87.8:4365/v3/api-docs
+Status: no_data
+Error: No data received after all retry attempts
+--------------------
+Port: 4381
+URL: http://172.16.87.8:4381/v3/api-docs
+Status: no_data
+Error: No data received after all retry attempts
+--------------------
+Port: 4384
+URL: http://172.16.87.8:4384/v3/api-docs
+Status: no_data
+Error: No data received after all retry attempts
+--------------------
+Port: 4386
+URL: http://172.16.87.8:4386/v3/api-docs
+Status: no_data
+Error: No data received after all retry attempts
+--------------------
+Port: 4388
+URL: http://172.16.87.8:4388/v3/api-docs
+Status: no_data
+Error: No data received after all retry attempts
+--------------------
+Port: 4437
+URL: http://172.16.87.8:4437/v3/api-docs
+Status: no_data
+Error: No data received after all retry attempts
+--------------------
+Port: 4439
+URL: http://172.16.87.8:4439/v3/api-docs
+Status: no_data
+Error: No data received after all retry attempts
+--------------------
+Port: 4382
+URL: http://172.16.87.8:4382/v3/api-docs
+Status: no_data
+Error: No data received after all retry attempts
+--------------------
+Port: 4383
+URL: http://172.16.87.8:4383/v3/api-docs
+Status: no_data
+Error: No data received after all retry attempts
+--------------------
+
+SUMMARY:
+--------------------
+Active APIs: 8 ports
+Deprecated/Inactive: 9 ports
+
+PORTS TO CHECK MANUALLY:
+  - Port 4365: No data received after all retry attempts
+  - Port 4381: No data received after all retry attempts
+  - Port 4384: No data received after all retry attempts
+  - Port 4386: No data received after all retry attempts
+  - Port 4388: No data received after all retry attempts
+  - Port 4437: No data received after all retry attempts
+  - Port 4439: No data received after all retry attempts
+  - Port 4382: No data received after all retry attempts
+  - Port 4383: No data received after all retry attempts

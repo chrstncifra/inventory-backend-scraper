@@ -1,0 +1,141 @@
+============================================================
+API CONNECTION SUMMARY REPORT
+============================================================
+Generated at: 2026-02-02 18:37:27
+Total ports configured: 22
+Successful connections: 6
+Failed connections: 16
+============================================================
+
+✅ SUCCESSFUL CONNECTIONS:
+----------------------------------------
+Port: 7036
+URL: http://172.16.87.8:7036/v3/api-docs
+Endpoints found: 1
+--------------------
+Port: 7037
+URL: http://172.16.87.8:7037/v3/api-docs
+Endpoints found: 1
+--------------------
+Port: 7039
+URL: http://172.16.87.8:7039/v3/api-docs
+Endpoints found: 1
+--------------------
+Port: 7044
+URL: http://172.16.87.8:7044/v3/api-docs
+Endpoints found: 2
+--------------------
+Port: 7049
+URL: http://172.16.87.8:7049/v3/api-docs
+Endpoints found: 2
+--------------------
+Port: 7053
+URL: http://172.16.87.8:7053/v3/api-docs
+Endpoints found: 2
+--------------------
+
+❌ FAILED CONNECTIONS:
+----------------------------------------
+Port: 7028
+URL: http://172.16.87.8:7028/v3/api-docs
+Status: no_data
+Error: No data received after all retry attempts
+--------------------
+Port: 7029
+URL: http://172.16.87.8:7029/v3/api-docs
+Status: no_data
+Error: No data received after all retry attempts
+--------------------
+Port: 7033
+URL: http://172.16.87.8:7033/v3/api-docs
+Status: no_data
+Error: No data received after all retry attempts
+--------------------
+Port: 7034
+URL: http://172.16.87.8:7034/v3/api-docs
+Status: no_data
+Error: No data received after all retry attempts
+--------------------
+Port: 7035
+URL: http://172.16.87.8:7035/v3/api-docs
+Status: no_data
+Error: No data received after all retry attempts
+--------------------
+Port: 7038
+URL: http://172.16.87.8:7038/v3/api-docs
+Status: no_data
+Error: No data received after all retry attempts
+--------------------
+Port: 7042
+URL: http://172.16.87.8:7042/v3/api-docs
+Status: no_data
+Error: No data received after all retry attempts
+--------------------
+Port: 7045
+URL: http://172.16.87.8:7045/v3/api-docs
+Status: no_data
+Error: No data received after all retry attempts
+--------------------
+Port: 7048
+URL: http://172.16.87.8:7048/v3/api-docs
+Status: no_data
+Error: No data received after all retry attempts
+--------------------
+Port: 7051
+URL: http://172.16.87.8:7051/v3/api-docs
+Status: no_data
+Error: No data received after all retry attempts
+--------------------
+Port: 7052
+URL: http://172.16.87.8:7052/v3/api-docs
+Status: no_data
+Error: No data received after all retry attempts
+--------------------
+Port: 7054
+URL: http://172.16.87.8:7054/v3/api-docs
+Status: no_data
+Error: No data received after all retry attempts
+--------------------
+Port: 7055
+URL: http://172.16.87.8:7055/v3/api-docs
+Status: no_data
+Error: No data received after all retry attempts
+--------------------
+Port: 7056
+URL: http://172.16.87.8:7056/v3/api-docs
+Status: no_data
+Error: No data received after all retry attempts
+--------------------
+Port: 7057
+URL: http://172.16.87.8:7057/v3/api-docs
+Status: no_data
+Error: No data received after all retry attempts
+--------------------
+Port: 7058
+URL: http://172.16.87.8:7058/v3/api-docs
+Status: no_data
+Error: No data received after all retry attempts
+--------------------
+
+SUMMARY:
+--------------------
+Active APIs: 6 ports
+Deprecated/Inactive: 16 ports
+
+PORTS TO CHECK MANUALLY:
+  - Port 7028: No data received after all retry attempts
+  - Port 7029: No data received after all retry attempts
+  - Port 7033: No data received after all retry attempts
+  - Port 7034: No data received after all retry attempts
+  - Port 7035: No data received after all retry attempts
+  - Port 7038: No data received after all retry attempts
+  - Port 7042: No data received after all retry attempts
+  - Port 7045: No data received after all retry attempts
+  - Port 7048: No data received after all retry attempts
+  - Port 7051: No data received after all retry attempts
+  - Port 7052: No data received after all retry attempts
+  - Port 7054: No data received after all retry attempts
+  - Port 7055: No data received after all retry attempts
+  - Port 7056: No data received after all retry attempts
+  - Port 7057: No data received after all retry attempts
+  - Port 7058: No data received after all retry attempts

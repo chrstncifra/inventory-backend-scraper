@@ -1,0 +1,1118 @@
+{
+  "generated_at": "2026-02-02T18:41:30.253425",
+  "total_endpoints": 139,
+  "endpoints": [
+    {
+      "name": "Customers",
+      "port": 3026,
+      "tags_title": "Customers",
+      "method": "POST",
+      "full_path": "/api/v1/validate",
+      "operation_id": "validateT24UserId"
+    },
+    {
+      "name": "Customers",
+      "port": 3026,
+      "tags_title": "Customers",
+      "method": "POST",
+      "full_path": "/api/v1/user/details",
+      "operation_id": "userDetails"
+    },
+    {
+      "name": "Customers",
+      "port": 3026,
+      "tags_title": "Customers",
+      "method": "POST",
+      "full_path": "/api/v1/details",
+      "operation_id": "customerDetails"
+    },
+    {
+      "name": "Customers",
+      "port": 3026,
+      "tags_title": "Customers",
+      "method": "POST",
+      "full_path": "/api/v1/createT24User",
+      "operation_id": "createT24User"
+    },
+    {
+      "name": "Customers",
+      "port": 3026,
+      "tags_title": "Customers",
+      "method": "POST",
+      "full_path": "/api/v1/createT24Customer",
+      "operation_id": "createT24Customer"
+    },
+    {
+      "name": "Customers",
+      "port": 3026,
+      "tags_title": "Customers",
+      "method": "POST",
+      "full_path": "/api/v1/cooling-off/inquiry",
+      "operation_id": "coolOff"
+    },
+    {
+      "name": "Customers",
+      "port": 3026,
+      "tags_title": "Customers",
+      "method": "POST",
+      "full_path": "/api/v1/contact/details",
+      "operation_id": "contactDetails"
+    },
+    {
+      "name": "Bills Pay Service",
+      "port": 3027,
+      "tags_title": "Bills Payment",
+      "method": "GET",
+      "full_path": "/api/v1/",
+      "operation_id": "enrolledBillerList"
+    },
+    {
+      "name": "Bills Pay Service",
+      "port": 3027,
+      "tags_title": "Bills Payment",
+      "method": "PUT",
+      "full_path": "/api/v1/",
+      "operation_id": "updateEnrolledBiller"
+    },
+    {
+      "name": "Bills Pay Service",
+      "port": 3027,
+      "tags_title": "Bills Payment",
+      "method": "POST",
+      "full_path": "/api/v1/",
+      "operation_id": "enrollBiller"
+    },
+    {
+      "name": "Bills Pay Service",
+      "port": 3027,
+      "tags_title": "Bills Payment",
+      "method": "POST",
+      "full_path": "/api/v1/validate",
+      "operation_id": "validateBiller"
+    },
+    {
+      "name": "Bills Pay Service",
+      "port": 3027,
+      "tags_title": "Bills Payment",
+      "method": "POST",
+      "full_path": "/api/v1/validate/bills",
+      "operation_id": "validatePayBills"
+    },
+    {
+      "name": "Bills Pay Service",
+      "port": 3027,
+      "tags_title": "Bills Payment",
+      "method": "POST",
+      "full_path": "/api/v1/pay/bills",
+      "operation_id": "transactPayBills"
+    },
+    {
+      "name": "Bills Pay Service",
+      "port": 3027,
+      "tags_title": "Bills Payment",
+      "method": "POST",
+      "full_path": "/api/v1/fee",
+      "operation_id": "billerServiceFee"
+    },
+    {
+      "name": "Bills Pay Service",
+      "port": 3027,
+      "tags_title": "Bills Payment",
+      "method": "POST",
+      "full_path": "/api/v1/enrolled/biller/info",
+      "operation_id": "enrolledBillerInfo"
+    },
+    {
+      "name": "Bills Pay Service",
+      "port": 3027,
+      "tags_title": "Bills Payment",
+      "method": "POST",
+      "full_path": "/api/v1/delete",
+      "operation_id": "deleteEnrolledBillerInfo"
+    },
+    {
+      "name": "Bills Pay Service",
+      "port": 3027,
+      "tags_title": "Bills Payment",
+      "method": "GET",
+      "full_path": "/api/v1/structures",
+      "operation_id": "billerStructure"
+    },
+    {
+      "name": "Bills Pay Service",
+      "port": 3027,
+      "tags_title": "Bills Payment",
+      "method": "GET",
+      "full_path": "/api/v1/lists",
+      "operation_id": "billerlist"
+    },
+    {
+      "name": "Bills Pay Service",
+      "port": 3027,
+      "tags_title": "Bills Payment",
+      "method": "GET",
+      "full_path": "/api/v1/categories",
+      "operation_id": "categoryList"
+    },
+    {
+      "name": "Bills Pay Service",
+      "port": 3027,
+      "tags_title": "Bills Payment",
+      "method": "GET",
+      "full_path": "/api/v1/{customerId}",
+      "operation_id": "enrolledBillerList_1"
+    },
+    {
+      "name": "Fund Transfers (PESONet)",
+      "port": 3029,
+      "tags_title": "Fund Transfers",
+      "method": "POST",
+      "full_path": "/api/v1/validate",
+      "operation_id": "ftvalidate"
+    },
+    {
+      "name": "Fund Transfers (PESONet)",
+      "port": 3029,
+      "tags_title": "Fund Transfers",
+      "method": "POST",
+      "full_path": "/api/v1/transfers",
+      "operation_id": "ewbtransfer"
+    },
+    {
+      "name": "Fund Transfers (PESONet)",
+      "port": 3029,
+      "tags_title": "PESONet Limit",
+      "method": "POST",
+      "full_path": "/api/v1/funds/transfer/limit",
+      "operation_id": "pesonetAmountLimit"
+    },
+    {
+      "name": "Fund Transfers (PESONet)",
+      "port": 3029,
+      "tags_title": "PESONet Limit",
+      "method": "POST",
+      "full_path": "/api/v1/funds/transfer/limit/validate",
+      "operation_id": "setLimitValidate"
+    },
+    {
+      "name": "Fund Transfers (PESONet)",
+      "port": 3029,
+      "tags_title": "PESONet Limit",
+      "method": "GET",
+      "full_path": "/api/v1/limits/{accountNumber}",
+      "operation_id": "inquireAmountLimit"
+    },
+    {
+      "name": "Fund Transfers (PESONet)",
+      "port": 3029,
+      "tags_title": "PESONet Limit",
+      "method": "GET",
+      "full_path": "/api/v1/limits/increments",
+      "operation_id": "limitsIncrements"
+    },
+    {
+      "name": "Time Deposit",
+      "port": 3032,
+      "tags_title": "Time Deposit",
+      "method": "POST",
+      "full_path": "/api/v1/validate",
+      "operation_id": "validate"
+    },
+    {
+      "name": "Time Deposit",
+      "port": 3032,
+      "tags_title": "Rollover",
+      "method": "POST",
+      "full_path": "/api/v1/rollover",
+      "operation_id": "rolloverTransaction"
+    },
+    {
+      "name": "Time Deposit",
+      "port": 3032,
+      "tags_title": "Rollover",
+      "method": "POST",
+      "full_path": "/api/v1/rollover/validate",
+      "operation_id": "rolloverValidate"
+    },
+    {
+      "name": "Time Deposit",
+      "port": 3032,
+      "tags_title": "Preterm",
+      "method": "POST",
+      "full_path": "/api/v1/preterm",
+      "operation_id": "pretermDetails"
+    },
+    {
+      "name": "Time Deposit",
+      "port": 3032,
+      "tags_title": "Preterm",
+      "method": "POST",
+      "full_path": "/api/v1/preterm/validate",
+      "operation_id": "pretermValidate"
+    },
+    {
+      "name": "Time Deposit",
+      "port": 3032,
+      "tags_title": "Preterm",
+      "method": "POST",
+      "full_path": "/api/v1/preterm/transaction",
+      "operation_id": "pretermTransaction"
+    },
+    {
+      "name": "Time Deposit",
+      "port": 3032,
+      "tags_title": "Partial Preterm",
+      "method": "POST",
+      "full_path": "/api/v1/preterm/partial",
+      "operation_id": "pretermPartialDetails"
+    },
+    {
+      "name": "Time Deposit",
+      "port": 3032,
+      "tags_title": "Partial Preterm",
+      "method": "POST",
+      "full_path": "/api/v1/preterm/partial/validate",
+      "operation_id": "pretermPartialValidate"
+    },
+    {
+      "name": "Time Deposit",
+      "port": 3032,
+      "tags_title": "Partial Preterm",
+      "method": "POST",
+      "full_path": "/api/v1/preterm/partial/transaction",
+      "operation_id": "pretermPartialTransaction"
+    },
+    {
+      "name": "Time Deposit",
+      "port": 3032,
+      "tags_title": "Payment",
+      "method": "POST",
+      "full_path": "/api/v1/payment/details",
+      "operation_id": "paymentDetails"
+    },
+    {
+      "name": "Time Deposit",
+      "port": 3032,
+      "tags_title": "Interest",
+      "method": "POST",
+      "full_path": "/api/v1/interests/computation",
+      "operation_id": "computeInterestRate"
+    },
+    {
+      "name": "Time Deposit",
+      "port": 3032,
+      "tags_title": "Interest",
+      "method": "POST",
+      "full_path": "/api/v1/interest/rate",
+      "operation_id": "interestRate"
+    },
+    {
+      "name": "Time Deposit",
+      "port": 3032,
+      "tags_title": "Arrangement",
+      "method": "POST",
+      "full_path": "/api/v1/arrangements",
+      "operation_id": "tdarrangements"
+    },
+    {
+      "name": "Time Deposit",
+      "port": 3032,
+      "tags_title": "Time Deposit",
+      "method": "POST",
+      "full_path": "/api/v1/",
+      "operation_id": "create"
+    },
+    {
+      "name": "Time Deposit",
+      "port": 3032,
+      "tags_title": "Arrangement",
+      "method": "GET",
+      "full_path": "/api/v1/{arrangement}",
+      "operation_id": "getTdArrangements"
+    },
+    {
+      "name": "Fund Transfers (SWIFT)",
+      "port": 3033,
+      "tags_title": "Fund Transfers",
+      "method": "POST",
+      "full_path": "/api/v1/validate",
+      "operation_id": "swiftValidateTransaction"
+    },
+    {
+      "name": "Fund Transfers (SWIFT)",
+      "port": 3033,
+      "tags_title": "Fund Transfers",
+      "method": "POST",
+      "full_path": "/api/v1/swift",
+      "operation_id": "swiftFundTransfer"
+    },
+    {
+      "name": "Fund Transfers (SWIFT)",
+      "port": 3033,
+      "tags_title": "Fund Transfers",
+      "method": "GET",
+      "full_path": "/api/v1/swift/libraries/countries",
+      "operation_id": "swiftCountryList"
+    },
+    {
+      "name": "Fund Transfers (SWIFT)",
+      "port": 3033,
+      "tags_title": "Fund Transfers",
+      "method": "GET",
+      "full_path": "/api/v1/swift/libraries/bic",
+      "operation_id": "swiftBICList"
+    },
+    {
+      "name": "Fund Transfers (PDDTS)",
+      "port": 3034,
+      "tags_title": "Fund Transfers",
+      "method": "POST",
+      "full_path": "/api/v1/validate",
+      "operation_id": "validateTransaction"
+    },
+    {
+      "name": "Fund Transfers (PDDTS)",
+      "port": 3034,
+      "tags_title": "Fund Transfers",
+      "method": "POST",
+      "full_path": "/api/v1/transfers",
+      "operation_id": "fundTransfer"
+    },
+    {
+      "name": "Mobile Check",
+      "port": 3035,
+      "tags_title": "Mobile Check",
+      "method": "POST",
+      "full_path": "/api/v1/validate",
+      "operation_id": "bankGenieValidateAuthenticityCheck"
+    },
+    {
+      "name": "Mobile Check",
+      "port": 3035,
+      "tags_title": "Mobile Check",
+      "method": "POST",
+      "full_path": "/api/v1/submit",
+      "operation_id": "bankGenieSubmitCheck"
+    },
+    {
+      "name": "Mobile Check",
+      "port": 3035,
+      "tags_title": "Mobile Check",
+      "method": "POST",
+      "full_path": "/api/v1/getImage",
+      "operation_id": "bankGenieGetImage"
+    },
+    {
+      "name": "Mobile Check",
+      "port": 3035,
+      "tags_title": "Mobile Check",
+      "method": "POST",
+      "full_path": "/api/v1/History",
+      "operation_id": "bankGenieTraceCheck"
+    },
+    {
+      "name": "Accounts",
+      "port": 3036,
+      "tags_title": "Accounts List",
+      "method": "POST",
+      "full_path": "/accounts/v1/retail/list",
+      "operation_id": "list"
+    },
+    {
+      "name": "Accounts",
+      "port": 3036,
+      "tags_title": "Accounts List",
+      "method": "POST",
+      "full_path": "/accounts/v1/list",
+      "operation_id": "list_1"
+    },
+    {
+      "name": "Accounts",
+      "port": 3036,
+      "tags_title": "Accounts Login Enquiry",
+      "method": "POST",
+      "full_path": "/accounts/v1/enquiry",
+      "operation_id": "enquiry"
+    },
+    {
+      "name": "Fund Transfers (EastWest)",
+      "port": 3038,
+      "tags_title": "Fund Transfers",
+      "method": "POST",
+      "full_path": "/api/v1/funds/validate",
+      "operation_id": "validate"
+    },
+    {
+      "name": "Fund Transfers (EastWest)",
+      "port": 3038,
+      "tags_title": "Fund Transfers",
+      "method": "POST",
+      "full_path": "/api/v1/funds/transfers",
+      "operation_id": "transfers"
+    },
+    {
+      "name": "Fund Transfers (EastWest)",
+      "port": 3038,
+      "tags_title": "Fund Transfers",
+      "method": "POST",
+      "full_path": "/api/v1/funds/transfers-async",
+      "operation_id": "transfersAsync"
+    },
+    {
+      "name": "Libraries",
+      "port": 3039,
+      "tags_title": "Link Information",
+      "method": "PUT",
+      "full_path": "/api/v1/update/information",
+      "operation_id": "updateLinkInformation"
+    },
+    {
+      "name": "Libraries",
+      "port": 3039,
+      "tags_title": "Local Bank Information",
+      "method": "PUT",
+      "full_path": "/api/v1/libraries/update/bank/information",
+      "operation_id": "updateBankInformation"
+    },
+    {
+      "name": "Libraries",
+      "port": 3039,
+      "tags_title": "Link Information",
+      "method": "POST",
+      "full_path": "/api/v1/link/information",
+      "operation_id": "linkInformation"
+    },
+    {
+      "name": "Libraries",
+      "port": 3039,
+      "tags_title": "Statement of Account",
+      "method": "POST",
+      "full_path": "/api/v1/libraries/soa",
+      "operation_id": "getSOAFile"
+    },
+    {
+      "name": "Libraries",
+      "port": 3039,
+      "tags_title": "Local Bank Information",
+      "method": "POST",
+      "full_path": "/api/v1/libraries/add/bank/information",
+      "operation_id": "addBankInformation"
+    },
+    {
+      "name": "Libraries",
+      "port": 3039,
+      "tags_title": "Link Information",
+      "method": "POST",
+      "full_path": "/api/v1/add/information",
+      "operation_id": "addLinkInformation"
+    },
+    {
+      "name": "Libraries",
+      "port": 3039,
+      "tags_title": "Local Bank Information",
+      "method": "GET",
+      "full_path": "/api/v1/libraries/bank/lists",
+      "operation_id": "bankList"
+    },
+    {
+      "name": "Client Registry",
+      "port": 3040,
+      "tags_title": "Client Registry",
+      "method": "PUT",
+      "full_path": "/api/v1/update",
+      "operation_id": "put"
+    },
+    {
+      "name": "Client Registry",
+      "port": 3040,
+      "tags_title": "Client Registry",
+      "method": "POST",
+      "full_path": "/api/v1/inquire",
+      "operation_id": "inquire"
+    },
+    {
+      "name": "Client Registry",
+      "port": 3040,
+      "tags_title": "Client Registry",
+      "method": "POST",
+      "full_path": "/api/v1/add",
+      "operation_id": "add"
+    },
+    {
+      "name": "Core Loans API",
+      "port": 3041,
+      "tags_title": "Core Loans",
+      "method": "POST",
+      "full_path": "/core/loans/v1/listing",
+      "operation_id": "listing"
+    },
+    {
+      "name": "Core Loans API",
+      "port": 3041,
+      "tags_title": "Core Loans",
+      "method": "POST",
+      "full_path": "/core/loans/v1/information",
+      "operation_id": "information"
+    },
+    {
+      "name": "Notifications Services",
+      "port": 3043,
+      "tags_title": "SMS",
+      "method": "POST",
+      "full_path": "/api/v1/sms/send",
+      "operation_id": "sendSMS"
+    },
+    {
+      "name": "Notifications Services",
+      "port": 3043,
+      "tags_title": "SMS",
+      "method": "POST",
+      "full_path": "/api/v1/sms/send/status",
+      "operation_id": "inquireStatus"
+    },
+    {
+      "name": "Notifications Services",
+      "port": 3043,
+      "tags_title": "Email",
+      "method": "POST",
+      "full_path": "/api/v1/email/send",
+      "operation_id": "sendSMS_1"
+    },
+    {
+      "name": "Notifications Services",
+      "port": 3043,
+      "tags_title": "Email",
+      "method": "POST",
+      "full_path": "/api/v1/email/send-with-attachments",
+      "operation_id": "sendSMSWithAttachments"
+    },
+    {
+      "name": "Deposit Account",
+      "port": 3044,
+      "tags_title": "Accounts",
+      "method": "POST",
+      "full_path": "/api/v1/transactions",
+      "operation_id": "depositAccountViewTransactionHistory"
+    },
+    {
+      "name": "Deposit Account",
+      "port": 3044,
+      "tags_title": "Accounts",
+      "method": "POST",
+      "full_path": "/api/v1/debit/validate",
+      "operation_id": "validateCardPIN"
+    },
+    {
+      "name": "Deposit Account",
+      "port": 3044,
+      "tags_title": "Accounts",
+      "method": "POST",
+      "full_path": "/api/v1/casa/accounts/validate",
+      "operation_id": "casaAccountValidation"
+    },
+    {
+      "name": "Deposit Account",
+      "port": 3044,
+      "tags_title": "Accounts",
+      "method": "POST",
+      "full_path": "/api/v1/accounts/status",
+      "operation_id": "inquireAccountStatus"
+    },
+    {
+      "name": "Deposit Account",
+      "port": 3044,
+      "tags_title": "Accounts",
+      "method": "POST",
+      "full_path": "/api/v1/accounts/deposits",
+      "operation_id": "inquireDepositAccount"
+    },
+    {
+      "name": "Deposit Account",
+      "port": 3044,
+      "tags_title": "Accounts",
+      "method": "GET",
+      "full_path": "/api/v1/{accountNumber}",
+      "operation_id": "customerInquiry"
+    },
+    {
+      "name": "Narada",
+      "port": 3045,
+      "tags_title": "Narada",
+      "method": "PUT",
+      "full_path": "/api/v1/cards/status",
+      "operation_id": "cardStatus"
+    },
+    {
+      "name": "Narada",
+      "port": 3045,
+      "tags_title": "Narada",
+      "method": "PUT",
+      "full_path": "/api/v1/cards/pin",
+      "operation_id": "cardPin"
+    },
+    {
+      "name": "Narada",
+      "port": 3045,
+      "tags_title": "Narada",
+      "method": "POST",
+      "full_path": "/api/v1/validate",
+      "operation_id": "cardValidation"
+    },
+    {
+      "name": "Narada",
+      "port": 3045,
+      "tags_title": "Narada",
+      "method": "POST",
+      "full_path": "/api/v1/cards/details",
+      "operation_id": "cardDetails"
+    },
+    {
+      "name": "Narada",
+      "port": 3045,
+      "tags_title": "Narada",
+      "method": "POST",
+      "full_path": "/api/v1/cards/creation",
+      "operation_id": "cardCreation"
+    },
+    {
+      "name": "Narada",
+      "port": 3045,
+      "tags_title": "Narada",
+      "method": "POST",
+      "full_path": "/api/v1/cardlists",
+      "operation_id": "cardlists"
+    },
+    {
+      "name": "RSA Services",
+      "port": 3046,
+      "tags_title": "RSA Services",
+      "method": "POST",
+      "full_path": "/rsa/v1/decryption",
+      "operation_id": "decryption"
+    },
+    {
+      "name": "RSA Services",
+      "port": 3046,
+      "tags_title": "RSA Services",
+      "method": "GET",
+      "full_path": "/rsa/v1/keys",
+      "operation_id": "keys"
+    },
+    {
+      "name": "RSA Services",
+      "port": 3046,
+      "tags_title": "RSA Services",
+      "method": "GET",
+      "full_path": "/rsa/v1/generate",
+      "operation_id": "generate"
+    },
+    {
+      "name": "Fund Transfers (KOMO)",
+      "port": 3047,
+      "tags_title": "Fund Transfers",
+      "method": "POST",
+      "full_path": "/api/v1/validate",
+      "operation_id": "validate"
+    },
+    {
+      "name": "Fund Transfers (KOMO)",
+      "port": 3047,
+      "tags_title": "Fund Transfers",
+      "method": "POST",
+      "full_path": "/api/v1/transfers",
+      "operation_id": "transfers"
+    },
+    {
+      "name": "Fund Transfers (InstaPay)",
+      "port": 3048,
+      "tags_title": "Fund Transfers",
+      "method": "POST",
+      "full_path": "/api/v1/validate",
+      "operation_id": "validate"
+    },
+    {
+      "name": "Fund Transfers (InstaPay)",
+      "port": 3048,
+      "tags_title": "Fund Transfers",
+      "method": "POST",
+      "full_path": "/api/v1/qr/decode",
+      "operation_id": "decodeQrCode"
+    },
+    {
+      "name": "Fund Transfers (InstaPay)",
+      "port": 3048,
+      "tags_title": "Fund Transfers",
+      "method": "POST",
+      "full_path": "/api/v1/qr/code",
+      "operation_id": "qrCode"
+    },
+    {
+      "name": "Fund Transfers (InstaPay)",
+      "port": 3048,
+      "tags_title": "Fund Transfers",
+      "method": "POST",
+      "full_path": "/api/v1/",
+      "operation_id": "transfers"
+    },
+    {
+      "name": "RSA Services",
+      "port": 3054,
+      "tags_title": "RSA Services",
+      "method": "POST",
+      "full_path": "/api/v1/decryption",
+      "operation_id": "decryption"
+    },
+    {
+      "name": "RSA Services",
+      "port": 3054,
+      "tags_title": "RSA Services",
+      "method": "GET",
+      "full_path": "/api/v1/retrieve-keys",
+      "operation_id": "getPublicKey"
+    },
+    {
+      "name": "RSA Services",
+      "port": 3054,
+      "tags_title": "RSA Services",
+      "method": "GET",
+      "full_path": "/api/v1/keys",
+      "operation_id": "keys"
+    },
+    {
+      "name": "QR API",
+      "port": 3055,
+      "tags_title": "QR Payment",
+      "method": "POST",
+      "full_path": "/qrph/v1/qr/decode",
+      "operation_id": "qrDecode"
+    },
+    {
+      "name": "QR API",
+      "port": 3055,
+      "tags_title": "QR Payment",
+      "method": "POST",
+      "full_path": "/qrph/v1/qr/code",
+      "operation_id": "qrGenerate"
+    },
+    {
+      "name": "QR API",
+      "port": 3055,
+      "tags_title": "Merchant Payment",
+      "method": "POST",
+      "full_path": "/api/v1/payments",
+      "operation_id": "transaction"
+    },
+    {
+      "name": "Fund Transfer Status",
+      "port": 3058,
+      "tags_title": "Inquire Fund Transfer Status",
+      "method": "POST",
+      "full_path": "/api/v1/inquire/status",
+      "operation_id": "inquireStatus"
+    },
+    {
+      "name": "eSOA",
+      "port": 3059,
+      "tags_title": "Statement of Account",
+      "method": "POST",
+      "full_path": "/api/v1/credit-card",
+      "operation_id": "creditCard"
+    },
+    {
+      "name": "eSOA",
+      "port": 3059,
+      "tags_title": "Statement of Account",
+      "method": "POST",
+      "full_path": "/api/v1/corporate/soa/list",
+      "operation_id": "stmtsList"
+    },
+    {
+      "name": "eSOA",
+      "port": 3059,
+      "tags_title": "Statement of Account",
+      "method": "POST",
+      "full_path": "/api/v1/casa",
+      "operation_id": "casa"
+    },
+    {
+      "name": "Investment Products",
+      "port": 3060,
+      "tags_title": "Investments Products",
+      "method": "POST",
+      "full_path": "/api/v1/securities",
+      "operation_id": "securities"
+    },
+    {
+      "name": "Investment Products",
+      "port": 3060,
+      "tags_title": "Investments Products",
+      "method": "POST",
+      "full_path": "/api/v1/money-market",
+      "operation_id": "moneyMarket"
+    },
+    {
+      "name": "Investment Products",
+      "port": 3060,
+      "tags_title": "Investments Products",
+      "method": "POST",
+      "full_path": "/api/v1/fx",
+      "operation_id": "forex"
+    },
+    {
+      "name": "Fraud Detection System",
+      "port": 3071,
+      "tags_title": "Fraud Detection System Transaction",
+      "method": "POST",
+      "full_path": "/api/v1/transactional",
+      "operation_id": "transaction"
+    },
+    {
+      "name": "Fraud Detection System",
+      "port": 3071,
+      "tags_title": "Fraud Detection System Non-monetary",
+      "method": "POST",
+      "full_path": "/api/v1/non-monetary",
+      "operation_id": "non"
+    },
+    {
+      "name": "Fraud Detection System",
+      "port": 3071,
+      "tags_title": "Fraud Detection System Log Failed Transaction",
+      "method": "POST",
+      "full_path": "/api/v1/log-failed-transaction",
+      "operation_id": "log"
+    },
+    {
+      "name": "Merchant",
+      "port": 3073,
+      "tags_title": "Merchant",
+      "method": "POST",
+      "full_path": "/merchant/v1/payments",
+      "operation_id": "transaction"
+    },
+    {
+      "name": "Notifications Services",
+      "port": 3074,
+      "tags_title": "SMS",
+      "method": "POST",
+      "full_path": "/api/v1/sms/send",
+      "operation_id": "sendSMS"
+    },
+    {
+      "name": "Notifications Services",
+      "port": 3074,
+      "tags_title": "Email",
+      "method": "POST",
+      "full_path": "/api/v1/email/send",
+      "operation_id": "sendEmail"
+    },
+    {
+      "name": "Transaction Fees",
+      "port": 3076,
+      "tags_title": "Transaction Fees",
+      "method": "GET",
+      "full_path": "/api/v1/fees",
+      "operation_id": "getTransactionFees"
+    },
+    {
+      "name": "Settings API",
+      "port": 3078,
+      "tags_title": "DXP Settings",
+      "method": "POST",
+      "full_path": "/api/v1/",
+      "operation_id": "updateSettings"
+    },
+    {
+      "name": "Settings API",
+      "port": 3078,
+      "tags_title": "DXP Settings",
+      "method": "GET",
+      "full_path": "/api/v1/list",
+      "operation_id": "listSettings"
+    },
+    {
+      "name": "Guava Fund Transfer API",
+      "port": 3082,
+      "tags_title": "Guava Fund Transfers",
+      "method": "POST",
+      "full_path": "/treasury/v1/transfer",
+      "operation_id": "processFundTransfer"
+    },
+    {
+      "name": "EWA API",
+      "port": 3083,
+      "tags_title": "Inquiry",
+      "method": "POST",
+      "full_path": "/ewa/v1/availment",
+      "operation_id": "processEwaAvailment"
+    },
+    {
+      "name": "EWA API",
+      "port": 3083,
+      "tags_title": "Inquiry",
+      "method": "POST",
+      "full_path": "/ewa/v1/account/details",
+      "operation_id": "inquireAccountDetails"
+    },
+    {
+      "name": "One Time Pin",
+      "port": 3084,
+      "tags_title": "OTP",
+      "method": "POST",
+      "full_path": "/api/v1/otp/validate",
+      "operation_id": "validateOTPSMS"
+    },
+    {
+      "name": "One Time Pin",
+      "port": 3084,
+      "tags_title": "OTP",
+      "method": "POST",
+      "full_path": "/api/v1/otp/validate/infobip",
+      "operation_id": "validateOTPSMSInfobip"
+    },
+    {
+      "name": "One Time Pin",
+      "port": 3084,
+      "tags_title": "OTP",
+      "method": "POST",
+      "full_path": "/api/v1/otp/send",
+      "operation_id": "sendOTPSMS"
+    },
+    {
+      "name": "One Time Pin",
+      "port": 3084,
+      "tags_title": "OTP",
+      "method": "POST",
+      "full_path": "/api/v1/otp/send/infobip",
+      "operation_id": "sendOTP"
+    },
+    {
+      "name": "Dependency Endpoints",
+      "port": 3085,
+      "tags_title": "Tag Name",
+      "method": "POST",
+      "full_path": "/endpointName",
+      "operation_id": "endpointName"
+    },
+    {
+      "name": "EasySaveGoal",
+      "port": 3086,
+      "tags_title": "EasySaveGoal",
+      "method": "PUT",
+      "full_path": "/api/v1/updateGoalPlan",
+      "operation_id": "updateGoalPlan"
+    },
+    {
+      "name": "EasySaveGoal",
+      "port": 3086,
+      "tags_title": "EasySaveGoal",
+      "method": "POST",
+      "full_path": "/api/v1/saveGoalPlan",
+      "operation_id": "addGoalPlan"
+    },
+    {
+      "name": "EasySaveGoal",
+      "port": 3086,
+      "tags_title": "EasySaveGoal",
+      "method": "POST",
+      "full_path": "/api/v1/getGoalPlan",
+      "operation_id": "getGoalPlan"
+    },
+    {
+      "name": "EasySaveGoal",
+      "port": 3086,
+      "tags_title": "EasySaveGoal",
+      "method": "POST",
+      "full_path": "/api/v1/deleteGoalPlan",
+      "operation_id": "deleteGoalPlan"
+    },
+    {
+      "name": "PhilSys",
+      "port": 3092,
+      "tags_title": "EVerify",
+      "method": "POST",
+      "full_path": "/everify/v1",
+      "operation_id": "verify"
+    },
+    {
+      "name": "PhilSys",
+      "port": 3092,
+      "tags_title": "EVerify",
+      "method": "POST",
+      "full_path": "/everify/v1/qr",
+      "operation_id": "queryverify"
+    },
+    {
+      "name": "PhilSys",
+      "port": 3092,
+      "tags_title": "EVerify",
+      "method": "POST",
+      "full_path": "/everify/v1/qr/check",
+      "operation_id": "querycheck"
+    },
+    {
+      "name": "PhilSys",
+      "port": 3092,
+      "tags_title": "EVerify",
+      "method": "POST",
+      "full_path": "/everify/v1/auth",
+      "operation_id": "authentication"
+    },
+    {
+      "name": "EKYCAPI",
+      "port": 3094,
+      "tags_title": "blob-storage-controller",
+      "method": "POST",
+      "full_path": "/api/v1/upload",
+      "operation_id": "uploadImage"
+    },
+    {
+      "name": "EKYCAPI",
+      "port": 3094,
+      "tags_title": "ekyc-controller",
+      "method": "POST",
+      "full_path": "/api/v1/upload-images",
+      "operation_id": "uploadJumioImages"
+    },
+    {
+      "name": "EKYCAPI",
+      "port": 3094,
+      "tags_title": "ekyc-controller",
+      "method": "POST",
+      "full_path": "/api/v1/get-images",
+      "operation_id": "workflowImages"
+    },
+    {
+      "name": "SMS Services",
+      "port": 3095,
+      "tags_title": "SMS",
+      "method": "POST",
+      "full_path": "/api/v1/sms/send",
+      "operation_id": "sendSMS"
+    },
+    {
+      "name": "SMS Services",
+      "port": 3095,
+      "tags_title": "SMS",
+      "method": "POST",
+      "full_path": "/api/v1/sms/send/status",
+      "operation_id": "inquireStatus"
+    },
+    {
+      "name": "Notifications Services",
+      "port": 3096,
+      "tags_title": "Email",
+      "method": "POST",
+      "full_path": "/api/v1/email/send",
+      "operation_id": "sendSMS"
+    },
+    {
+      "name": "Notifications Services",
+      "port": 3096,
+      "tags_title": "Email",
+      "method": "POST",
+      "full_path": "/api/v1/email/send-with-attachments",
+      "operation_id": "sendSMSWithAttachments"
+    }
+  ]
+}

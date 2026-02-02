@@ -1,0 +1,470 @@
+{
+  "generated_at": "2026-02-02T19:23:28.779387",
+  "total_endpoints": 58,
+  "endpoints": [
+    {
+      "name": "Account Creation",
+      "port": 4196,
+      "tags_title": "Accounts",
+      "method": "PUT",
+      "full_path": "/accounts/v1/restrictions",
+      "operation_id": "accountsRestriction"
+    },
+    {
+      "name": "Account Creation",
+      "port": 4196,
+      "tags_title": "Accounts",
+      "method": "POST",
+      "full_path": "/accounts/v1/inquireAccount",
+      "operation_id": "inquireAccount"
+    },
+    {
+      "name": "Account Creation",
+      "port": 4196,
+      "tags_title": "Accounts",
+      "method": "POST",
+      "full_path": "/accounts/v1/create",
+      "operation_id": "createDebitCustomer"
+    },
+    {
+      "name": "Account Creation",
+      "port": 4196,
+      "tags_title": "Accounts",
+      "method": "POST",
+      "full_path": "/accounts/v1/createEmployee",
+      "operation_id": "createEmployeeAccount"
+    },
+    {
+      "name": "Account Creation",
+      "port": 4196,
+      "tags_title": "Accounts",
+      "method": "POST",
+      "full_path": "/accounts/v1/closure",
+      "operation_id": "closureOfCustomerAccount"
+    },
+    {
+      "name": "Customers API",
+      "port": 4338,
+      "tags_title": "Customers Controller",
+      "method": "POST",
+      "full_path": "/customers/v1/updateEKYCDate",
+      "operation_id": "updateEKYCDate"
+    },
+    {
+      "name": "Customers API",
+      "port": 4338,
+      "tags_title": "Customers Controller",
+      "method": "POST",
+      "full_path": "/customers/v1/updateCustomerInfo",
+      "operation_id": "updateCustomerInfo"
+    },
+    {
+      "name": "Customers API",
+      "port": 4338,
+      "tags_title": "Customers Controller",
+      "method": "POST",
+      "full_path": "/customers/v1/inquire",
+      "operation_id": "checkCustomerIfExist"
+    },
+    {
+      "name": "Customers API",
+      "port": 4338,
+      "tags_title": "Customers Controller",
+      "method": "POST",
+      "full_path": "/customers/v1/getCustInfo",
+      "operation_id": "getCustInfo"
+    },
+    {
+      "name": "Customers API",
+      "port": 4338,
+      "tags_title": "Customers Controller",
+      "method": "POST",
+      "full_path": "/customers/v1/create",
+      "operation_id": "createT24CustomerV2"
+    },
+    {
+      "name": "Customers API",
+      "port": 4338,
+      "tags_title": "Customers Controller",
+      "method": "POST",
+      "full_path": "/customers/v1/checkDuplicateProduct",
+      "operation_id": "checkDuplicateProduct"
+    },
+    {
+      "name": "Customers API",
+      "port": 4338,
+      "tags_title": "Customers Controller",
+      "method": "POST",
+      "full_path": "/customers/v1/checkDuplicateNumber",
+      "operation_id": "checkDuplicateNumber"
+    },
+    {
+      "name": "Risk Assessment",
+      "port": 4318,
+      "tags_title": "Risk Assessment API",
+      "method": "POST",
+      "full_path": "/assessment/v1/watchlistCheck",
+      "operation_id": "watchlistCheck"
+    },
+    {
+      "name": "Risk Assessment",
+      "port": 4318,
+      "tags_title": "Risk Assessment API",
+      "method": "POST",
+      "full_path": "/assessment/v1/profiles",
+      "operation_id": "riskProfileRetail"
+    },
+    {
+      "name": "Risk Assessment",
+      "port": 4318,
+      "tags_title": "Risk Assessment API",
+      "method": "POST",
+      "full_path": "/assessment/v1/profiles/corporate",
+      "operation_id": "riskProfileCorp"
+    },
+    {
+      "name": "Risk Assessment",
+      "port": 4318,
+      "tags_title": "Risk Assessment API",
+      "method": "POST",
+      "full_path": "/assessment/v1/clearWatchlistCheckCache",
+      "operation_id": "inquireCountryRisk"
+    },
+    {
+      "name": "Dependency Endpoints",
+      "port": 4339,
+      "tags_title": "Products",
+      "method": "POST",
+      "full_path": "/products/v1/clearDepositproducts",
+      "operation_id": "clearCountryList"
+    },
+    {
+      "name": "Dependency Endpoints",
+      "port": 4339,
+      "tags_title": "Products",
+      "method": "POST",
+      "full_path": "/products/v1/clearConfigurations",
+      "operation_id": "clearConfigurations"
+    },
+    {
+      "name": "Dependency Endpoints",
+      "port": 4339,
+      "tags_title": "Products",
+      "method": "GET",
+      "full_path": "/products/v1/depositproducts",
+      "operation_id": "endpointName"
+    },
+    {
+      "name": "Library API",
+      "port": 4364,
+      "tags_title": "Library",
+      "method": "POST",
+      "full_path": "/library/v1/clearSourceOfIncomeList",
+      "operation_id": "clearSourceOfIncomeList"
+    },
+    {
+      "name": "Library API",
+      "port": 4364,
+      "tags_title": "Library",
+      "method": "POST",
+      "full_path": "/library/v1/clearOccupations",
+      "operation_id": "clearOccupations"
+    },
+    {
+      "name": "Library API",
+      "port": 4364,
+      "tags_title": "Library",
+      "method": "POST",
+      "full_path": "/library/v1/clearNationalities",
+      "operation_id": "clearNationalities"
+    },
+    {
+      "name": "Library API",
+      "port": 4364,
+      "tags_title": "Library",
+      "method": "POST",
+      "full_path": "/library/v1/clearGenders",
+      "operation_id": "clearGenders"
+    },
+    {
+      "name": "Library API",
+      "port": 4364,
+      "tags_title": "Library",
+      "method": "POST",
+      "full_path": "/library/v1/clearCountryList",
+      "operation_id": "clearCountryList"
+    },
+    {
+      "name": "Library API",
+      "port": 4364,
+      "tags_title": "Library",
+      "method": "POST",
+      "full_path": "/library/v1/clearConfigurations",
+      "operation_id": "clearConfigurations"
+    },
+    {
+      "name": "Library API",
+      "port": 4364,
+      "tags_title": "Library",
+      "method": "POST",
+      "full_path": "/library/v1/clearCivilStatuses",
+      "operation_id": "clearCivilStatuses"
+    },
+    {
+      "name": "Library API",
+      "port": 4364,
+      "tags_title": "Library",
+      "method": "POST",
+      "full_path": "/library/v1/clearBranchList",
+      "operation_id": "clearBranchList"
+    },
+    {
+      "name": "Library API",
+      "port": 4364,
+      "tags_title": "Library",
+      "method": "POST",
+      "full_path": "/library/v1/clearAll",
+      "operation_id": "clearAll"
+    },
+    {
+      "name": "Library API",
+      "port": 4364,
+      "tags_title": "Library",
+      "method": "GET",
+      "full_path": "/library/v1/getSourceOfIncomeList",
+      "operation_id": "getSourceOfIncomeList"
+    },
+    {
+      "name": "Library API",
+      "port": 4364,
+      "tags_title": "Library",
+      "method": "GET",
+      "full_path": "/library/v1/getOccupations",
+      "operation_id": "getOccupations"
+    },
+    {
+      "name": "Library API",
+      "port": 4364,
+      "tags_title": "Library",
+      "method": "GET",
+      "full_path": "/library/v1/getNationalities",
+      "operation_id": "getNationalities"
+    },
+    {
+      "name": "Library API",
+      "port": 4364,
+      "tags_title": "Library",
+      "method": "GET",
+      "full_path": "/library/v1/getGenders",
+      "operation_id": "getGenders"
+    },
+    {
+      "name": "Library API",
+      "port": 4364,
+      "tags_title": "Library",
+      "method": "GET",
+      "full_path": "/library/v1/getCountryList",
+      "operation_id": "getCountryList"
+    },
+    {
+      "name": "Library API",
+      "port": 4364,
+      "tags_title": "Library",
+      "method": "GET",
+      "full_path": "/library/v1/getCivilStatuses",
+      "operation_id": "getCivilStatuses"
+    },
+    {
+      "name": "Library API",
+      "port": 4364,
+      "tags_title": "Library",
+      "method": "GET",
+      "full_path": "/library/v1/getBranchList",
+      "operation_id": "getBranchList"
+    },
+    {
+      "name": "Ekyc API",
+      "port": 4385,
+      "tags_title": "EKyc",
+      "method": "POST",
+      "full_path": "/ekyc/v1/updateApplicationStatus",
+      "operation_id": "updateApplicationStatus"
+    },
+    {
+      "name": "Ekyc API",
+      "port": 4385,
+      "tags_title": "EKyc",
+      "method": "POST",
+      "full_path": "/ekyc/v1/queueForRetrieval",
+      "operation_id": "queueForRetrieval"
+    },
+    {
+      "name": "Ekyc API",
+      "port": 4385,
+      "tags_title": "EKyc",
+      "method": "POST",
+      "full_path": "/ekyc/v1/inquireApplicationStatus",
+      "operation_id": "inquireApplicationStatus"
+    },
+    {
+      "name": "Ekyc API",
+      "port": 4385,
+      "tags_title": "EKyc",
+      "method": "POST",
+      "full_path": "/ekyc/v1/getCustomerKYCDetails",
+      "operation_id": "getCustomerKYCDetails"
+    },
+    {
+      "name": "Eforex API",
+      "port": 4399,
+      "tags_title": "Eforex Controller",
+      "method": "POST",
+      "full_path": "/eforex/v1/validateSynch",
+      "operation_id": "validateSynch"
+    },
+    {
+      "name": "Eforex API",
+      "port": 4399,
+      "tags_title": "Eforex Controller",
+      "method": "POST",
+      "full_path": "/eforex/v1/transferSynch",
+      "operation_id": "transferSynch"
+    },
+    {
+      "name": "Eforex API",
+      "port": 4399,
+      "tags_title": "Eforex Controller",
+      "method": "POST",
+      "full_path": "/eforex/v1/time-deposit/validate",
+      "operation_id": "timeDepositValidate"
+    },
+    {
+      "name": "Eforex API",
+      "port": 4399,
+      "tags_title": "Eforex Controller",
+      "method": "POST",
+      "full_path": "/eforex/v1/time-deposit/inquire-references",
+      "operation_id": "inquireReferencesTD"
+    },
+    {
+      "name": "Eforex API",
+      "port": 4399,
+      "tags_title": "Eforex Controller",
+      "method": "POST",
+      "full_path": "/eforex/v1/time-deposit/generateATP",
+      "operation_id": "timeDepositGenerateATP"
+    },
+    {
+      "name": "Eforex API",
+      "port": 4399,
+      "tags_title": "Eforex Controller",
+      "method": "POST",
+      "full_path": "/eforex/v1/time-deposit/buy",
+      "operation_id": "timeDeposit"
+    },
+    {
+      "name": "Eforex API",
+      "port": 4399,
+      "tags_title": "Eforex Controller",
+      "method": "POST",
+      "full_path": "/eforex/v1/inquireReference",
+      "operation_id": "inquireReference"
+    },
+    {
+      "name": "Eforex API",
+      "port": 4399,
+      "tags_title": "Eforex Controller",
+      "method": "POST",
+      "full_path": "/eforex/v1/generateATPForm",
+      "operation_id": "generateATPForm"
+    },
+    {
+      "name": "Eforex API",
+      "port": 4399,
+      "tags_title": "Eforex Controller",
+      "method": "GET",
+      "full_path": "/eforex/v1/time-deposit/inquire",
+      "operation_id": "inquireReferenceTD"
+    },
+    {
+      "name": "Eforex API",
+      "port": 4399,
+      "tags_title": "Eforex Controller",
+      "method": "GET",
+      "full_path": "/eforex/v1/rates",
+      "operation_id": "getForexRates"
+    },
+    {
+      "name": "UITF API",
+      "port": 4438,
+      "tags_title": "Accounts Controller",
+      "method": "POST",
+      "full_path": "/uitf/v1/dispositions",
+      "operation_id": "createDisposition"
+    },
+    {
+      "name": "UITF API",
+      "port": 4438,
+      "tags_title": "Accounts Controller",
+      "method": "POST",
+      "full_path": "/uitf/v1/customers/accounts",
+      "operation_id": "createCustomerAccount"
+    },
+    {
+      "name": "UITF API",
+      "port": 4438,
+      "tags_title": "Accounts Controller",
+      "method": "POST",
+      "full_path": "/uitf/v1/csafScoring",
+      "operation_id": "getCSAFScoring"
+    },
+    {
+      "name": "UITF API",
+      "port": 4438,
+      "tags_title": "Accounts Controller",
+      "method": "POST",
+      "full_path": "/uitf/v1/clearNavpuCache",
+      "operation_id": "clearNavpuCache"
+    },
+    {
+      "name": "UITF API",
+      "port": 4438,
+      "tags_title": "Accounts Controller",
+      "method": "POST",
+      "full_path": "/uitf/v1/clearAccountsOutstanding",
+      "operation_id": "clearAccountsOutstanding"
+    },
+    {
+      "name": "UITF API",
+      "port": 4438,
+      "tags_title": "Accounts Controller",
+      "method": "POST",
+      "full_path": "/uitf/v1/clearAccountsCache",
+      "operation_id": "clearAccountsCache"
+    },
+    {
+      "name": "UITF API",
+      "port": 4438,
+      "tags_title": "Accounts Controller",
+      "method": "POST",
+      "full_path": "/uitf/v1/accounts",
+      "operation_id": "getCustomerAccount"
+    },
+    {
+      "name": "UITF API",
+      "port": 4438,
+      "tags_title": "Accounts Controller",
+      "method": "POST",
+      "full_path": "/uitf/v1/accounts/outstanding",
+      "operation_id": "getCustomerTransactions"
+    },
+    {
+      "name": "UITF API",
+      "port": 4438,
+      "tags_title": "Accounts Controller",
+      "method": "GET",
+      "full_path": "/uitf/v1/navpu",
+      "operation_id": "getNAVPURates"
+    }
+  ]
+}
